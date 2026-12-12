@@ -1,6 +1,7 @@
 # Power BI guide: Saudi Open Data Quality Scorecard
 
 This guide builds a 5-page report in **Power BI Desktop (Windows)** from the CSV files in this folder.
+The finished report is already saved as `saudi_open_data_scorecard.pbix` in this folder. Use this guide to understand it or rebuild it.
 Every file is produced by `scripts/export_powerbi.py`. Re-run that script after re-running the notebooks, then click **Refresh** in Power BI.
 
 ---

@@ -26,7 +26,7 @@ sequenceDiagram
     Portal-->>Pipe: Returns JSON with dates, frequency and declared columns
     Pipe->>Pipe: Profiles, scores 5 quality dimensions, repeats the checks in SQL, runs governance checks
     Pipe-->>Out: Writes scorecard, findings log, governance flags, report and Power BI tables
-    Note over Out: Power BI .pbix file is PLANNED. Tables and build guide are done.
+    Note over Out: Power BI report (.pbix, 5 pages) is built from the tables.
     Steward->>Out: Reviews scores, findings and possible disclosure risks
     Out-->>Steward: Shows which datasets to fix first and why
     opt PLANNED and outside this project
@@ -129,8 +129,8 @@ sequenceDiagram
     Note over Me,PBI: Power BI scorecard
     Me->>Py: Run scripts/export_powerbi.py
     Py-->>Disk: Write 11 tidy CSV tables to the powerbi folder
-    Me->>PBI: PLANNED - load the CSVs and build 5 pages with powerbi/POWERBI_GUIDE.md
-    PBI-->>Me: PLANNED - scorecard report saved as a .pbix file
+    Me->>PBI: Load the CSVs and build 5 pages with powerbi/POWERBI_GUIDE.md
+    PBI-->>Me: Scorecard report saved as powerbi/saudi_open_data_scorecard.pbix
     end
 
     Me->>Disk: Write README.md and report/report.md from the outputs
@@ -143,7 +143,8 @@ sequenceDiagram
    again in `sql/00_views.sql`. If Python and SQL agree, that is real evidence the rules are right. The one shared step is finding the
    header and removing title and footer rows.
 3. **Power BI only gets finished tables.** All calculations happen in Python and SQL. Power BI just averages and ranks with a few DAX
-   measures, so the numbers in the dashboard match the report. Building the `.pbix` is the only step still **PLANNED**.
+   measures, so the numbers in the dashboard match the report. The built `.pbix` was checked against the guide's expected values
+   (80.5 average, 46 of 113 rules not fully passed, 75 small cells).
 
 ### How it connects
 - **Up:** this is the inside of the **My pipeline** box in Level 0. Its last steps produce the **Scorecard outputs** box.
@@ -295,7 +296,7 @@ sequenceDiagram
 | Business glossary | none | **PLANNED, not built.** A short list of terms (health region, encounter, notifiable disease…) would fit a governance portfolio | (would feed the README and Power BI tooltips) |
 | `scripts/export_powerbi.py` | 1 | Turns the outputs into 11 star-schema tables | `powerbi/*.csv` |
 | `powerbi/POWERBI_GUIDE.md` | 0, 1 | Click-by-click build steps, relationships, DAX measures, expected values | The `.pbix` file |
-| Power BI scorecard (`.pbix`) | 0, 1 | **PLANNED.** 5-page report built from the 11 tables | The decision maker in Level 0 |
+| `powerbi/saudi_open_data_scorecard.pbix` | 0, 1 | 5-page report built from the 11 tables: scorecard, rule detail, findings, disclosure risk, region rates | The decision maker in Level 0 |
 | `findings_log.md` | 0, 1, 2a | Every observation with date, dataset and evidence | README key findings, report, Power BI findings table |
 | `README.md` and `report/report.md` | 0, 1 | Project summary and a 3-page findings report with recommendations | Readers and interviewers |
 
@@ -325,4 +326,4 @@ Public for all 8, because the data are counts by health region with no identifie
 The portal's firewall blocks scripted file downloads, so I didn't try to get around it. The script only calls the public metadata API, with a User-Agent that says what it is. I kept the raw files unchanged and hashed them, so anyone can check that my copies match.
 
 **8. What would you do next?**
-Build the Power BI file from the prepared tables, add a short business glossary, and send the findings to the publisher as concrete fixes: retire the duplicate, retitle C v2, standardise region names, and fill the declared columns from the files themselves.
+Add a short business glossary, and send the findings to the publisher as concrete fixes: retire the duplicate, retitle C v2, standardise region names, and fill the declared columns from the files themselves.

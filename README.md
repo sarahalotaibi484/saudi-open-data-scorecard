@@ -2,7 +2,7 @@
 
 A data-quality and data-governance review of **8 Ministry of Health datasets** published on the Saudi Open Data Portal
 ([open.data.gov.sa](https://open.data.gov.sa)). It covers profiling, quality scores in Python and again in SQL, an NDMO classification
-and PDPL disclosure-risk check, and tables ready for Power BI.
+and PDPL disclosure-risk check, and a 5-page Power BI report.
 
 > Scores are calculated **as of 2026-12-10**. Timeliness depends on that date (see *Limitations*).
 
@@ -44,7 +44,7 @@ Full IDs are in `data/metadata/dataset_metadata.csv`.
 | 3 | **15 rules in 5 dimensions**, each scored 0–100; equal weights; sensitivity check | `notebooks/02_quality_scores.ipynb` |
 | 4 | The same 15 rules re-implemented in **SQLite** (cleaning done in SQL too) and compared with Python | `sql/`, `scripts/run_sql_checks.py` |
 | 5 | NDMO classification check; PDPL direct-identifier scan; small-cell (1–4) screen | `notebooks/03_governance_pdpl.ipynb` |
-| 6 | Tidy star-schema tables + click-by-click Power BI guide with DAX | `powerbi/` |
+| 6 | Tidy star-schema tables, a click-by-click guide with DAX, and the built 5-page report | `powerbi/` |
 | 7 | Rates per 100,000 by region; IQR outlier screen; blood bank 2023→2024 change | `notebooks/04_anomalies.ipynb` |
 
 The scoring rules (rule, formula, why) are listed in a table at the top of notebook 02. In short:
@@ -131,8 +131,12 @@ python scripts/export_powerbi.py
 ```
 
 To reproduce the timeliness scores of a past run, set `AS_OF` to a fixed date in the first code cell of notebook 02
-(e.g. `pd.Timestamp("2026-12-10")`). The SQL check always uses the as-of date stored by notebook 02. To build the report in
-Power BI Desktop, follow [`powerbi/POWERBI_GUIDE.md`](powerbi/POWERBI_GUIDE.md).
+(e.g. `pd.Timestamp("2026-12-10")`). The SQL check always uses the as-of date stored by notebook 02.
+
+The Power BI report is [`powerbi/saudi_open_data_scorecard.pbix`](powerbi/saudi_open_data_scorecard.pbix) (5 pages: Scorecard,
+Rule detail, Findings log, Disclosure risk, Region rates). It reads the CSVs from `D:\saudi-open-data-scorecard\powerbi\`; if the
+project sits elsewhere, change the source paths (see the guide) and click **Refresh**. To rebuild it by hand, follow
+[`powerbi/POWERBI_GUIDE.md`](powerbi/POWERBI_GUIDE.md).
 
 ## Project structure
 
@@ -144,7 +148,7 @@ data/processed/      cleaned tables, scorecard, governance and anomaly outputs, 
 notebooks/           01 profiling, 02 quality scores, 03 governance/PDPL, 04 anomalies
 scripts/             reading/cleaning helpers, metadata fetch, SQLite load + checks, Power BI export
 sql/                 00 views, 01–05 one file per dimension, 06 scorecard
-powerbi/             tables for Power BI + POWERBI_GUIDE.md
+powerbi/             11 tables, POWERBI_GUIDE.md and the built report (.pbix)
 report/report.md     2–3 page write-up
 findings_log.md      every observation with evidence
 ```
