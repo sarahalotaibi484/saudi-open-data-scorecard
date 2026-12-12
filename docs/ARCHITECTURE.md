@@ -293,7 +293,7 @@ sequenceDiagram
 | `data/reference/region_aliases.csv` | 1, 2b | 6 documented spelling variants of region names, used only for joins | Governance notebook, anomaly notebook, Power BI region table |
 | `notebooks/03_governance_pdpl.ipynb` | 1, 2b | Identifier scan, small-cell (1–4) screen, NDMO classification check per dataset | `identifier_scan.csv`, `small_cells.csv`, `classification_assessment.csv` |
 | `notebooks/04_anomalies.ipynb` (optional) | 1 | Rates per 100,000, IQR outlier screen, blood bank year-on-year change | `anomaly_*.csv`, report section 6 |
-| Business glossary | none | **PLANNED, not built.** A short list of terms (health region, encounter, notifiable disease…) would fit a governance portfolio | (would feed the README and Power BI tooltips) |
+| `docs/BUSINESS_GLOSSARY.md` + `data/reference/business_glossary.csv` | none | 16 terms with Arabic name, working definition, unit, columns and quality notes; draft for the publisher to confirm | README; questions to the publisher |
 | `scripts/export_powerbi.py` | 1 | Turns the outputs into 11 star-schema tables | `powerbi/*.csv` |
 | `powerbi/POWERBI_GUIDE.md` | 0, 1 | Click-by-click build steps, relationships, DAX measures, expected values | The `.pbix` file |
 | `powerbi/saudi_open_data_scorecard.pbix` | 0, 1 | 5-page report built from the 11 tables: scorecard, rule detail, findings, disclosure risk, region rates | The decision maker in Level 0 |
@@ -326,4 +326,4 @@ Public for all 8, because the data are counts by health region with no identifie
 The portal's firewall blocks scripted file downloads, so I didn't try to get around it. The script only calls the public metadata API, with a User-Agent that says what it is. I kept the raw files unchanged and hashed them, so anyone can check that my copies match.
 
 **8. What would you do next?**
-Add a short business glossary, and send the findings to the publisher as concrete fixes: retire the duplicate, retitle C v2, standardise region names, and fill the declared columns from the files themselves.
+Ask the publisher to confirm the glossary definitions, and send the findings as concrete fixes: retire the duplicate, retitle C v2, standardise region names, and fill the declared columns from the files themselves.

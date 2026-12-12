@@ -56,6 +56,8 @@ The scoring rules (rule, formula, why) are listed in a table at the top of noteb
 
 Every observation is logged with evidence (file + row/column) in [`findings_log.md`](findings_log.md).
 Diagrams of how the pieces fit together, at three zoom levels, are in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+The terms used in the data (health region, emergency encounter, blood donors vs collected units, notifiable disease, small cell…)
+are defined in the [business glossary](docs/BUSINESS_GLOSSARY.md).
 
 ## Key findings
 
@@ -143,12 +145,13 @@ project sits elsewhere, change the source paths (see the guide) and click **Refr
 ```
 data/raw/            16 original files, never modified
 data/metadata/       portal metadata (raw JSON + tables), file inventory
-data/reference/      region alias table (documented spelling variants)
+data/reference/      region alias table (documented spelling variants), business glossary CSV
 data/processed/      cleaned tables, scorecard, governance and anomaly outputs, SQLite DB (not in git)
 notebooks/           01 profiling, 02 quality scores, 03 governance/PDPL, 04 anomalies
 scripts/             reading/cleaning helpers, metadata fetch, SQLite load + checks, Power BI export
 sql/                 00 views, 01–05 one file per dimension, 06 scorecard
 powerbi/             11 tables, POWERBI_GUIDE.md and the built report (.pbix)
+docs/                architecture diagrams, business glossary
 report/report.md     2–3 page write-up
 findings_log.md      every observation with evidence
 ```
