@@ -1,0 +1,161 @@
+﻿dataset,region,in_reference
+A_population_2022,Riyadh,True
+A_population_2022,The Holy Capital,True
+A_population_2022,Jeddah,True
+A_population_2022,Ta`if,True
+A_population_2022,Medinah,True
+A_population_2022,Qaseem,True
+A_population_2022,Eastern,True
+A_population_2022,Al-Ahsa,True
+A_population_2022,Hafr Al-Baten,True
+A_population_2022,Aseer,True
+A_population_2022,Bishah,True
+A_population_2022,Tabouk,True
+A_population_2022,Ha`il,True
+A_population_2022,Northern,True
+A_population_2022,Jazan,True
+A_population_2022,Najran,True
+A_population_2022,Al-Bahah,True
+A_population_2022,Al-Jouf,True
+A_population_2022,Qurayyat,True
+A_population_2022,Qunfudah,True
+B_bloodbanks_2023,Riyadh,True
+B_bloodbanks_2023,The Holy Capital,True
+B_bloodbanks_2023,Jeddah,True
+B_bloodbanks_2023,Ta`if,True
+B_bloodbanks_2023,Medinah,True
+B_bloodbanks_2023,Qaseem,True
+B_bloodbanks_2023,Eastern,True
+B_bloodbanks_2023,Al-Ahsa,True
+B_bloodbanks_2023,Hafr Al-Baten,True
+B_bloodbanks_2023,Aseer,True
+B_bloodbanks_2023,Bishah,True
+B_bloodbanks_2023,Tabouk,True
+B_bloodbanks_2023,Ha`il,True
+B_bloodbanks_2023,Northern Borders,False
+B_bloodbanks_2023,Jazan,True
+B_bloodbanks_2023,Najran,True
+B_bloodbanks_2023,Al-Bahah,True
+B_bloodbanks_2023,Al-Jouf,True
+B_bloodbanks_2023,Qurayyat,True
+B_bloodbanks_2023,Qunfudah,True
+B_bloodbanks_2024,Riyadh,True
+B_bloodbanks_2024,The Holy Capital,True
+B_bloodbanks_2024,Jeddah,True
+B_bloodbanks_2024,Ta`if,True
+B_bloodbanks_2024,Madinah,False
+B_bloodbanks_2024,Qassim,False
+B_bloodbanks_2024,Eastern,True
+B_bloodbanks_2024,Al-Ahsa,True
+B_bloodbanks_2024,Hafr Al-Baten,True
+B_bloodbanks_2024,Asir,False
+B_bloodbanks_2024,Bishah,True
+B_bloodbanks_2024,Tabouk,True
+B_bloodbanks_2024,Hail,False
+B_bloodbanks_2024,Northern Borders,False
+B_bloodbanks_2024,Jazan,True
+B_bloodbanks_2024,Najran,True
+B_bloodbanks_2024,Al-Bahah,True
+B_bloodbanks_2024,Al Jouf,False
+B_bloodbanks_2024,Qurayyat,True
+B_bloodbanks_2024,Qunfudah,True
+C_emergency_2023_v1,Riyadh,True
+C_emergency_2023_v1,The Holy Capital,True
+C_emergency_2023_v1,Jeddah,True
+C_emergency_2023_v1,Ta`if,True
+C_emergency_2023_v1,Medinah,True
+C_emergency_2023_v1,Qaseem,True
+C_emergency_2023_v1,Eastern,True
+C_emergency_2023_v1,Al-Ahsa,True
+C_emergency_2023_v1,Hafr Al-Baten,True
+C_emergency_2023_v1,Aseer,True
+C_emergency_2023_v1,Bishah,True
+C_emergency_2023_v1,Tabouk,True
+C_emergency_2023_v1,Ha`il,True
+C_emergency_2023_v1,Northern Borders,False
+C_emergency_2023_v1,Jazan,True
+C_emergency_2023_v1,Najran,True
+C_emergency_2023_v1,Al-Bahah,True
+C_emergency_2023_v1,Al-Jouf,True
+C_emergency_2023_v1,Qurayyat,True
+C_emergency_2023_v1,Qunfudah,True
+C_emergency_2023_v2,Riyadh,True
+C_emergency_2023_v2,The Holy Capital,True
+C_emergency_2023_v2,Jeddah,True
+C_emergency_2023_v2,Ta`if,True
+C_emergency_2023_v2,Medinah,True
+C_emergency_2023_v2,Qaseem,True
+C_emergency_2023_v2,Eastern,True
+C_emergency_2023_v2,Al-Ahsa,True
+C_emergency_2023_v2,Hafr Al-Baten,True
+C_emergency_2023_v2,Aseer,True
+C_emergency_2023_v2,Bishah,True
+C_emergency_2023_v2,Tabouk,True
+C_emergency_2023_v2,Ha`il,True
+C_emergency_2023_v2,Northern Borders,False
+C_emergency_2023_v2,Jazan,True
+C_emergency_2023_v2,Najran,True
+C_emergency_2023_v2,Al-Bahah,True
+C_emergency_2023_v2,Al-Jouf,True
+C_emergency_2023_v2,Qurayyat,True
+C_emergency_2023_v2,Qunfudah,True
+D_infectious_2023_part1,Riyadh,True
+D_infectious_2023_part1,The Holy Capital,True
+D_infectious_2023_part1,Jeddah,True
+D_infectious_2023_part1,Ta`if,True
+D_infectious_2023_part1,Medinah,True
+D_infectious_2023_part1,Qaseem,True
+D_infectious_2023_part1,Eastern,True
+D_infectious_2023_part1,Al-Ahsa,True
+D_infectious_2023_part1,Hafr Al-Baten,True
+D_infectious_2023_part1,Aseer,True
+D_infectious_2023_part1,Bishah,True
+D_infectious_2023_part1,Tabouk,True
+D_infectious_2023_part1,Ha`il,True
+D_infectious_2023_part1,Northern Borders,False
+D_infectious_2023_part1,Jazan,True
+D_infectious_2023_part1,Najran,True
+D_infectious_2023_part1,Al-Bahah,True
+D_infectious_2023_part1,Al-Jouf,True
+D_infectious_2023_part1,Qurayyat,True
+D_infectious_2023_part1,Qunfudah,True
+D_infectious_2023_part2,Riyadh,True
+D_infectious_2023_part2,The Holy Capital,True
+D_infectious_2023_part2,Jeddah,True
+D_infectious_2023_part2,Ta`if,True
+D_infectious_2023_part2,Medinah,True
+D_infectious_2023_part2,Qaseem,True
+D_infectious_2023_part2,Eastern,True
+D_infectious_2023_part2,Al-Ahsa,True
+D_infectious_2023_part2,Hafr Al-Baten,True
+D_infectious_2023_part2,Aseer,True
+D_infectious_2023_part2,Bishah,True
+D_infectious_2023_part2,Tabouk,True
+D_infectious_2023_part2,Ha`il,True
+D_infectious_2023_part2,Northern Borders,False
+D_infectious_2023_part2,Jazan,True
+D_infectious_2023_part2,Najran,True
+D_infectious_2023_part2,Al-Bahah,True
+D_infectious_2023_part2,Al-Jouf,True
+D_infectious_2023_part2,Qurayyat,True
+D_infectious_2023_part2,Qunfudah,True
+D_infectious_2023_part3,Riyadh,True
+D_infectious_2023_part3,The Holy Capital,True
+D_infectious_2023_part3,Jeddah,True
+D_infectious_2023_part3,Ta`if,True
+D_infectious_2023_part3,Medinah,True
+D_infectious_2023_part3,Qaseem,True
+D_infectious_2023_part3,Eastern,True
+D_infectious_2023_part3,Al-Ahsa,True
+D_infectious_2023_part3,Hafr Al-Baten,True
+D_infectious_2023_part3,Aseer,True
+D_infectious_2023_part3,Bishah,True
+D_infectious_2023_part3,Tabouk,True
+D_infectious_2023_part3,Ha`il,True
+D_infectious_2023_part3,Northern Borders,False
+D_infectious_2023_part3,Jazan,True
+D_infectious_2023_part3,Najran,True
+D_infectious_2023_part3,Al-Bahah,True
+D_infectious_2023_part3,Al-Jouf,True
+D_infectious_2023_part3,Qurayyat,True
+D_infectious_2023_part3,Qunfudah,True

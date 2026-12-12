@@ -1,0 +1,187 @@
+{
+ "createdAt": "2024-09-12 09:17:16",
+ "updatedAt": "2024-09-16 11:47:14",
+ "datasetID": "0c803464-a26c-4105-8a12-130f3c5a95bd",
+ "titleEn": "Population By Health Regions and Nationality 2022G",
+ "titleAr": "عدد السكان بالمناطق الصحية حسب الجنسية لعام 2022م",
+ "descriptionAr": "مجموعة البيانات هذه تمثل عدد السكان بالمناطق الصحية حسب الجنسية سواء كان سعودي أو غير سعودي لعام 2022م. \t",
+ "descriptionEn": "This dataset represents the population of health regions by nationality, whether Saudi or non-Saudi for the year 2022",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2022-01-01",
+  "toDate": "2022-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2024-09-16 11:47:14",
+   "updatedAt": "2024-09-16 11:47:14",
+   "datasetID": "0c803464-a26c-4105-8a12-130f3c5a95bd",
+   "resourceID": "f731fbbf-3c38-4408-8f78-753232647f2e",
+   "name": "Population By Health Regions and Nationality 2022G",
+   "descriptionEn": "This dataset represents the population of health regions by nationality, whether Saudi or non-Saudi, for the year 2022 AD.",
+   "descriptionAr": "مجموعة البيانات هذه تمثل عدد السكان بالمناطق الصحية حسب الجنسية سواء كان سعودي أو غير سعودي لعام 2022م.",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "ad99aead-9a16-429a-942b-424dd5175558",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "94ce0418-1dcc-44de-88f4-4b201616e9ff",
+     "resourceID": null,
+     "name": "Total",
+     "type": "numeric"
+    },
+    {
+     "columnID": "b9ebdf00-cd30-4470-a5bb-b16a969f1379",
+     "resourceID": null,
+     "name": "Saudi",
+     "type": "numeric"
+    },
+    {
+     "columnID": "1d2bce12-f0b3-4367-86b5-f71b8744e2e1",
+     "resourceID": null,
+     "name": "Non Saudi",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/0c803464-a26c-4105-8a12-130f3c5a95bd/v1/Population By Health Regions and Nationality 2022G.xlsx",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2024-09-16 11:47:14",
+   "updatedAt": "2024-09-16 11:47:14",
+   "datasetID": "0c803464-a26c-4105-8a12-130f3c5a95bd",
+   "resourceID": "fcf14283-2138-4f27-b20d-a6e4fb4a9693",
+   "name": "Population By Health Regions and Nationality 2022",
+   "descriptionEn": "This dataset represents the population of health regions by nationality, whether Saudi or non-Saudi, for the year 2022 AD.",
+   "descriptionAr": "مجموعة البيانات هذه تمثل عدد السكان بالمناطق الصحية حسب الجنسية سواء كان سعودي أو غير سعودي لعام 2022م. \t\t\t\t\n",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "bdd5faea-edf1-4203-b78e-084e277e25aa",
+     "resourceID": null,
+     "name": "Total",
+     "type": "numeric"
+    },
+    {
+     "columnID": "2fb00b62-8f3f-4b03-8a75-275fbfc9596f",
+     "resourceID": null,
+     "name": "Saudi",
+     "type": "numeric"
+    },
+    {
+     "columnID": "ff578a45-88fe-4d70-b74b-cd82ce977a6e",
+     "resourceID": null,
+     "name": "Non Saudi",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f993e4b1-16a3-4ac8-9dbc-fccec1531dbf",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/0c803464-a26c-4105-8a12-130f3c5a95bd/v1/Population By Health Regions and Nationality 2022.csv",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "e251eda2-3f36-4e46-8d40-9eea3c178384",
+   "titleEn": "Population and Housing",
+   "titleAr": "السكان والإسكان",
+   "name": "population_and_housing",
+   "descriptionEn": "Population and Housing",
+   "descriptionAr": "السكان والإسكان",
+   "noDatasets": 531
+  },
+  {
+   "categoryID": "f46873c6-1efb-4cef-bb87-ac70fa9556e8",
+   "titleEn": "statistics",
+   "titleAr": "أحصائيات",
+   "name": "statistics",
+   "descriptionEn": "statistics",
+   "descriptionAr": "أحصائيات",
+   "noDatasets": 3630
+  },
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "c5fc58ae-e7f6-48c4-9c10-daaf6e7fb4fe",
+   "name": "غير سعودي"
+  },
+  {
+   "tagID": "4971a121-b97f-42b0-99d4-e800e33bc10f",
+   "name": "المجموع"
+  },
+  {
+   "tagID": "8ee6f5b5-e4df-4033-8dd6-0863e0d833ac",
+   "name": "Population"
+  },
+  {
+   "tagID": "2acae140-7efe-474d-a121-21b0238cccf2",
+   "name": "Nationality"
+  },
+  {
+   "tagID": "9ec54324-8a91-4528-91b7-149fdca41f99",
+   "name": "2022"
+  },
+  {
+   "tagID": "cd600bd9-4c6b-48e3-a3a3-1309e131dea3",
+   "name": "المنطقة الصحية"
+  },
+  {
+   "tagID": "f42fb797-2109-42c0-921b-ff87d2272131",
+   "name": "Region"
+  },
+  {
+   "tagID": "a5ed6ac2-fbf2-425e-b7cf-0e9cdd6b1ebd",
+   "name": "Health Region"
+  },
+  {
+   "tagID": "8f27d0c4-cda7-45fc-8f38-69f8ec19a8f5",
+   "name": "Total"
+  },
+  {
+   "tagID": "ab43ca13-5e4d-4f18-bffc-363f29e7d29f",
+   "name": "Saudi"
+  },
+  {
+   "tagID": "4a684ff9-5dca-47e7-90ec-218407fa752c",
+   "name": "Non Saudis"
+  },
+  {
+   "tagID": "e6b15b77-b1cb-4aa1-a2f1-0dfde2bfdd6e",
+   "name": "سعودي"
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

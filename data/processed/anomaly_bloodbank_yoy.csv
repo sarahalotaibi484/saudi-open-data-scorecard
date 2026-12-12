@@ -1,0 +1,43 @@
+﻿measure,region,y2023,y2024,change_pct,iqr_outlier
+Transfused blood units,Riyadh,56334.0,70578.0,25.3,
+Transfused blood units,The Holy Capital,50188.0,52133.0,3.9,
+Transfused blood units,Jeddah,22826.55,33189.0,45.4,
+Transfused blood units,Ta`if,7431.0,9249.0,24.5,
+Transfused blood units,Medinah,21117.0,21961.0,4.0,
+Transfused blood units,Qaseem,13674.0,22083.0,61.5,
+Transfused blood units,Eastern,24679.0,45031.0,82.5,high
+Transfused blood units,Al-Ahsa,19323.0,18918.0,-2.1,
+Transfused blood units,Hafr Al-Baten,4517.0,3854.0,-14.7,
+Transfused blood units,Aseer,19152.0,20093.0,4.9,
+Transfused blood units,Bishah,5136.0,4749.0,-7.5,
+Transfused blood units,Tabouk,8305.0,7901.0,-4.9,
+Transfused blood units,Ha`il,5631.0,9159.0,62.7,
+Transfused blood units,Northern,5440.0,4510.0,-17.1,
+Transfused blood units,Jazan,33662.0,32425.0,-3.7,
+Transfused blood units,Najran,11414.0,6425.0,-43.7,
+Transfused blood units,Al-Bahah,6569.0,6504.0,-1.0,
+Transfused blood units,Al-Jouf,6464.0,9125.0,41.2,
+Transfused blood units,Qurayyat,2962.0,2799.0,-5.5,
+Transfused blood units,Qunfudah,5947.0,4734.0,-20.4,
+Transfused blood units,Total,330771.55,385420.0,16.5,(national)
+Investigations (renamed),Riyadh,501240.0,825712.0,64.7,high
+Investigations (renamed),The Holy Capital,485970.0,470040.0,-3.3,
+Investigations (renamed),Jeddah,506844.0,489524.0,-3.4,
+Investigations (renamed),Ta`if,147412.0,154384.0,4.7,
+Investigations (renamed),Medinah,348710.0,368580.0,5.7,
+Investigations (renamed),Qaseem,192855.0,227360.0,17.9,
+Investigations (renamed),Eastern,466069.0,454879.0,-2.4,
+Investigations (renamed),Al-Ahsa,181200.0,164437.0,-9.3,
+Investigations (renamed),Hafr Al-Baten,59100.0,63620.0,7.6,
+Investigations (renamed),Aseer,279562.0,134249.0,-52.0,low
+Investigations (renamed),Bishah,60860.0,51008.0,-16.2,
+Investigations (renamed),Tabouk,125212.0,108528.0,-13.3,
+Investigations (renamed),Ha`il,120296.0,113689.0,-5.5,
+Investigations (renamed),Northern,69680.0,70127.0,0.6,
+Investigations (renamed),Jazan,369550.0,369550.0,0.0,
+Investigations (renamed),Najran,123141.0,97611.0,-20.7,
+Investigations (renamed),Al-Bahah,69273.0,74409.0,7.4,
+Investigations (renamed),Al-Jouf,88910.0,53791.0,-39.5,
+Investigations (renamed),Qurayyat,33520.0,37655.0,12.3,
+Investigations (renamed),Qunfudah,66960.0,32930.0,-50.8,low
+Investigations (renamed),Total,4296364.0,4362083.0,1.5,(national)

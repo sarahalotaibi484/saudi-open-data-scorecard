@@ -1,0 +1,177 @@
+{
+ "createdAt": "2024-10-15 11:22:50",
+ "updatedAt": "2024-10-15 11:34:27",
+ "datasetID": "66cea4e3-eefa-4c95-92dc-3b89ca8b6db0",
+ "titleEn": "Reported Cases of Notifiable Infectious Diseases by Health Region 2023",
+ "titleAr": "حالات الأمراض المعدية المبلغة خلال 2023م حسب المنطقة الصحية",
+ "descriptionAr": "تمثل هذه البيانات حالات الأمراض المعدية المبلغ عنها خلال عام 2023 حسب المنطقة الصحية.",
+ "descriptionEn": "This data represents the reported cases of infectious diseases during 2023 by health region.",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2023-01-01",
+  "toDate": "2023-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2024-10-15 11:34:28",
+   "updatedAt": "2024-10-15 11:34:28",
+   "datasetID": "66cea4e3-eefa-4c95-92dc-3b89ca8b6db0",
+   "resourceID": "bc158882-8207-4ed2-8ed7-87a20191b2df",
+   "name": "Notifiable Infectious Diseases by Health R 2023",
+   "descriptionEn": "This data represents the reported cases of infectious diseases during 2023 by health region.",
+   "descriptionAr": "تمثل هذه البيانات حالات الأمراض المعدية المبلغ عنها خلال عام 2023 حسب المنطقة الصحية.",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "32a12956-1f8b-4416-839f-1fb4601576c9",
+     "resourceID": null,
+     "name": "Brucellosis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "6100ae06-f706-47c1-bd8d-214df6550739",
+     "resourceID": null,
+     "name": "Rubella",
+     "type": "numeric"
+    },
+    {
+     "columnID": "2a12c7b7-0a0e-465f-a177-2550817909de",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "ceec9ba4-f787-4631-a230-6d902035460d",
+     "resourceID": null,
+     "name": "Poliomyelitis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "aaf4e171-6452-4c70-b3a9-811a3b5d0643",
+     "resourceID": null,
+     "name": "Whooping cough",
+     "type": "numeric"
+    },
+    {
+     "columnID": "ece119c6-f3f8-474c-abb8-d61b873f72cc",
+     "resourceID": null,
+     "name": "Chickenpox",
+     "type": "numeric"
+    },
+    {
+     "columnID": "26f0a1ee-e00e-4c17-ad9b-e3fb784205a6",
+     "resourceID": null,
+     "name": "Meningitis",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/66cea4e3-eefa-4c95-92dc-3b89ca8b6db0/v1/Notifiable Infectious Diseases by Health R 2023.csv",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2024-10-15 11:34:28",
+   "updatedAt": "2024-10-15 11:34:28",
+   "datasetID": "66cea4e3-eefa-4c95-92dc-3b89ca8b6db0",
+   "resourceID": "6b895062-bc26-4d84-8677-b2387b84550c",
+   "name": "Notifiable Infectious Diseases by Health Region",
+   "descriptionEn": "This data represents the reported cases of infectious diseases during 2023 by health region.",
+   "descriptionAr": "تمثل هذه البيانات حالات الأمراض المعدية المبلغ عنها خلال عام 2023 حسب المنطقة الصحية.",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "963c3833-e687-459e-97d5-2e7a57088ad6",
+     "resourceID": null,
+     "name": "Brucellosis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "95c68781-fdbe-4d3e-ba79-3c8f848cd5b1",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "c44694a8-495a-4ba1-af8b-41c6229cb43e",
+     "resourceID": null,
+     "name": "Chickenpox",
+     "type": "numeric"
+    },
+    {
+     "columnID": "3c1dd27c-a578-4269-ba19-b7a2bbfaee39",
+     "resourceID": null,
+     "name": "Rubella",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f7b2bb72-4945-4208-b3b3-fc92978cb5d3",
+     "resourceID": null,
+     "name": "Cholera",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/66cea4e3-eefa-4c95-92dc-3b89ca8b6db0/v1/Notifiable Infectious Diseases by Health Region.xlsx",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "b76a3b6e-087f-480c-9db9-5092da9e2285",
+   "name": "حالات الأمراض المعدية"
+  },
+  {
+   "tagID": "07351d41-6fec-4878-9114-0dcc926cc03c",
+   "name": "المنطقة الصحية"
+  },
+  {
+   "tagID": "7f73c566-7fc3-4ddd-a18b-c67d8da552f7",
+   "name": "الأمراض المعدية المبلغة"
+  },
+  {
+   "tagID": "8c1e4fba-b8e7-416b-bb63-de99f0570740",
+   "name": "cases of infectious diseases"
+  },
+  {
+   "tagID": "14ba3e3d-bddd-43c7-bc3a-c66a35ed0725",
+   "name": "2023"
+  },
+  {
+   "tagID": "ccaecd21-9c14-4d9c-a810-0ab0c554edbc",
+   "name": "Health Region"
+  },
+  {
+   "tagID": "4f25560a-5c0f-4bf9-8fd7-07235f00c0ae",
+   "name": "reported cases"
+  },
+  {
+   "tagID": "1b37790d-14b9-471b-a61d-0bf5fba14ef1",
+   "name": "infectious diseases"
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

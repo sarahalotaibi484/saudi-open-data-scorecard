@@ -1,0 +1,16 @@
+﻿rule_id,dimension,rule_name,formula,why
+C1,Completeness,value cells filled,filled value cells / all value cells x 100,Empty counts can't be analysed
+C2,Completeness,metadata filled,filled fields / 14 key portal fields x 100,Open data must be findable and understandable
+V1,Validity,region in reference list,"regions matching dataset A (trim, spaces, case) / 20 x 100",Region is the join key
+V2,Validity,plausible counts,whole numbers >= 0 / filled value cells x 100,All values are counts
+V3,Validity,stored as plain numbers,cells without thousands separators / all value cells (CSV+XLSX) x 100,Machine-readable numbers
+U1,Uniqueness,no duplicate rows,unique rows / rows x 100,Duplicate rows double count
+U2,Uniqueness,no duplicate regions,unique region names / region rows x 100,One row per region
+U3,Uniqueness,not a re-publication,"0 if identical to an earlier dataset, else 100",Duplicate publications confuse users
+K1,Consistency,CSV = XLSX values,identical value cells / value cells x 100,Two formats should hold the same data
+K2,Consistency,CSV = XLSX headers,identical raw headers / columns x 100,Same column names in every format
+K3,Consistency,totals reconcile,passing total checks / total checks x 100,Internal arithmetic consistency
+K4,Consistency,metadata matches file,"declared actual columns / actual columns x 100 (mean CSV, XLSX)",Declared schema should describe the file
+K5,Consistency,schema stable across years,value columns named as in previous edition / value columns x 100 (B 2024 only),Renamed columns break trends
+T1,Timeliness,publication lag,"100 x max(0, 1 - lag days / 730)",Late data is less useful
+T2,Timeliness,staleness vs frequency,"100 if age <= 365 d, then linear to 0 at 730 d",Yearly data should be refreshed yearly

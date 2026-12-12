@@ -1,0 +1,254 @@
+{
+ "createdAt": "2024-09-16 15:13:13",
+ "updatedAt": "2024-09-16 17:37:51",
+ "datasetID": "51525919-afc3-4f0b-8929-7c020e749d04",
+ "titleEn": "Reported Cases of Notifiable Infectious Diseases by Health Region 2023G",
+ "titleAr": "تمثل هذه البيانات الحالات المبلغ عنها من الأمراض المعدية الواجب الإبلاغ عنها حسب المنطقة الصحية 2023م",
+ "descriptionAr": "تمثل هذه البيانات الحالات المبلغ عنها من الأمراض المعدية الواجب الإبلاغ عنها حسب المنطقة الصحية 2023م",
+ "descriptionEn": "These data represent Reported Cases of Notifiable Infectious Diseases by Health Region2023G",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2023-01-01",
+  "toDate": "2023-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2024-09-16 17:37:51",
+   "updatedAt": "2024-09-16 17:37:51",
+   "datasetID": "51525919-afc3-4f0b-8929-7c020e749d04",
+   "resourceID": "cd138d5f-6766-4765-9c85-29b4f1002e52",
+   "name": "Notifiable Infectious Diseases by Health Region",
+   "descriptionEn": "These data represent Reported Cases of Notifiable Infectious Diseases by Health Region",
+   "descriptionAr": "تمثل هذه البيانات الحالات المبلغ عنها من الأمراض المعدية الواجب الإبلاغ عنها حسب المنطقة الصحية",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "04efefbc-f6d1-45dd-9b99-18ae1e988478",
+     "resourceID": null,
+     "name": "Typhoid & paratyphoid",
+     "type": "numeric"
+    },
+    {
+     "columnID": "d493e769-a8ea-4afe-83f8-1d10f8cf15aa",
+     "resourceID": null,
+     "name": "Bacillary dysentery (Shigellosis)",
+     "type": "numeric"
+    },
+    {
+     "columnID": "cefbab4b-1d5c-494d-a568-4ba1c0ad54b6",
+     "resourceID": null,
+     "name": "Khurma fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "39e7f9a8-ae36-4355-9e62-5589608e87d0",
+     "resourceID": null,
+     "name": "Echinococcus hydatid disease",
+     "type": "numeric"
+    },
+    {
+     "columnID": "839ef2fc-3af3-4ae3-93c2-64c414b18a19",
+     "resourceID": null,
+     "name": "Yellow fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "999f8390-d3a0-42ee-84d9-7600e13a4934",
+     "resourceID": null,
+     "name": "Dengue fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "0abf222b-6acd-47a8-a562-96c6c168a9bf",
+     "resourceID": null,
+     "name": "Rabies",
+     "type": "numeric"
+    },
+    {
+     "columnID": "00216317-c1a7-46fc-a153-a2df88026e1d",
+     "resourceID": null,
+     "name": "Plague",
+     "type": "numeric"
+    },
+    {
+     "columnID": "8f45ece5-8a4f-4bce-ab9f-b582acceac33",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "153e0b06-4979-4f85-bc94-dea5e69e78ef",
+     "resourceID": null,
+     "name": "Salmonella",
+     "type": "numeric"
+    },
+    {
+     "columnID": "e060fa64-1005-4b13-9f8d-e74c901fcd00",
+     "resourceID": null,
+     "name": "Hepatitis    ",
+     "type": "numeric"
+    },
+    {
+     "columnID": "9fa9a9d8-6c82-4098-a2c7-ebef4c80630e",
+     "resourceID": null,
+     "name": "Rift vally fever",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/51525919-afc3-4f0b-8929-7c020e749d04/v1/Notifiable Infectious Diseases by Health Region.xlsx",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2024-09-16 17:37:51",
+   "updatedAt": "2024-09-16 17:37:51",
+   "datasetID": "51525919-afc3-4f0b-8929-7c020e749d04",
+   "resourceID": "8363d423-f4d0-4afe-8e6a-ad42f7f28161",
+   "name": "Notifiable Infectious Diseases with Health Region",
+   "descriptionEn": "These data represent Reported Cases of Notifiable Infectious Diseases by Health Region",
+   "descriptionAr": "تمثل هذه البيانات الحالات المبلغ عنها من الأمراض المعدية الواجب الإبلاغ عنها حسب المنطقة الصحية",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "4efa456c-9e16-4dfd-855c-317f93589bb2",
+     "resourceID": null,
+     "name": "Plague",
+     "type": "numeric"
+    },
+    {
+     "columnID": "9d142aab-6d7c-45d3-a8b2-353c029dba94",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "8327c077-2a08-4aad-ab56-41a394426390",
+     "resourceID": null,
+     "name": "Bacillary dysentery (Shigellosis)",
+     "type": "numeric"
+    },
+    {
+     "columnID": "b89679a5-ac06-40ce-b8c2-4638c575f0f9",
+     "resourceID": null,
+     "name": "Yellow fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "5595a91b-5340-4534-aed3-4f5ee444df71",
+     "resourceID": null,
+     "name": "Rabies",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f2e99037-ad33-44c6-833d-5bbc66389ed6",
+     "resourceID": null,
+     "name": "Dengue fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "98bed2bf-f784-476d-bbd9-9864a60e4297",
+     "resourceID": null,
+     "name": "Khurma fever",
+     "type": "numeric"
+    },
+    {
+     "columnID": "bfcf595d-3cbe-4045-9f69-a4ae84956120",
+     "resourceID": null,
+     "name": "Hepatitis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f8d52aa3-c651-4efc-b1ac-c1b4ceb270f8",
+     "resourceID": null,
+     "name": "Echinococcus hydatid disease",
+     "type": "numeric"
+    },
+    {
+     "columnID": "b1a7fa12-d78d-45ac-a4a5-d06a4d20bb3f",
+     "resourceID": null,
+     "name": "Typhoid & paratyphoid",
+     "type": "numeric"
+    },
+    {
+     "columnID": "bae021df-3a51-476f-b2f8-d588d85b07b7",
+     "resourceID": null,
+     "name": "Salmonella",
+     "type": "numeric"
+    },
+    {
+     "columnID": "4933d055-6451-4080-8311-f17e26c74c29",
+     "resourceID": null,
+     "name": "Rift Vally fever",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/51525919-afc3-4f0b-8929-7c020e749d04/v1/Notifiable Infectious Diseases with Health Region.csv",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  },
+  {
+   "categoryID": "f46873c6-1efb-4cef-bb87-ac70fa9556e8",
+   "titleEn": "statistics",
+   "titleAr": "أحصائيات",
+   "name": "statistics",
+   "descriptionEn": "statistics",
+   "descriptionAr": "أحصائيات",
+   "noDatasets": 3630
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "e9dcc4f2-e94d-43be-add2-23e3ea9aef7d",
+   "name": "Infectious Diseases"
+  },
+  {
+   "tagID": "7615aa0b-a0ba-46ee-90a7-ddbe5271da3b",
+   "name": "Notifiable Diseases"
+  },
+  {
+   "tagID": "c21b086b-462a-4909-b091-cc1a6148dd75",
+   "name": "Reported Cases of Diseases"
+  },
+  {
+   "tagID": "c56f4e64-c484-45c1-a345-953f918f03fd",
+   "name": "Health Region"
+  },
+  {
+   "tagID": "11a46b6a-48a7-4693-a2f2-a392d3a676a1",
+   "name": "الحالات المبلغ عنها من الأمراض المعدية"
+  },
+  {
+   "tagID": "b795793c-f25c-44dc-9987-4375f1e47122",
+   "name": "الأمراض المعدية"
+  },
+  {
+   "tagID": "1ff9849f-86ca-4470-92df-da92dc05f839",
+   "name": "المنطقة الصحية"
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

@@ -1,0 +1,121 @@
+﻿dataset,dimension,rule,score_python,score_sql,abs_diff,match,detail_python,detail_sql,_merge
+A_population_2022,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 126 value cells,0 empty of 126 value cells,both
+A_population_2022,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+A_population_2022,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 63 value cells,0 differing of 63 value cells,both
+A_population_2022,Consistency,K2 CSV = XLSX headers,75.0,75.0,0.0,True,different: 'Non Saudi' vs ' Non Saudi',different: 'Non Saudi' vs ' Non Saudi',both
+A_population_2022,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,48/48 total checks pass,48/48 total checks pass,both
+A_population_2022,Consistency,K4 metadata matches file,100.0,100.0,0.0,True,"declared coverage CSV 100.0%, XLSX 100.0%","declared coverage CSV 100.0%, XLSX 100.0%",both
+A_population_2022,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+A_population_2022,Timeliness,T1 publication lag,14.9,14.931506849315069,0.03150684931506831,True,"created 2024-09-12, period ended 2022-12-31: 621 days","created 2024-09-12, period ended 2022-12-31: 621 days",both
+A_population_2022,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)","last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)",both
+A_population_2022,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+A_population_2022,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+A_population_2022,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+A_population_2022,Validity,V1 region in reference list,100.0,100.0,0.0,True,20/20 match A; not matching: none,20/20 match A; not matching: none,both
+A_population_2022,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 126 filled cells,0 implausible of 126 filled cells,both
+A_population_2022,Validity,V3 stored as plain numbers,50.0,50.0,0.0,True,63 of 126 value cells (CSV+XLSX) have thousands separators,63 of 126 value cells (CSV+XLSX) have thousands separators,both
+B_bloodbanks_2023,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 126 value cells,0 empty of 126 value cells,both
+B_bloodbanks_2023,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+B_bloodbanks_2023,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 63 value cells,0 differing of 63 value cells,both
+B_bloodbanks_2023,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+B_bloodbanks_2023,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,6/6 total checks pass,6/6 total checks pass,both
+B_bloodbanks_2023,Consistency,K4 metadata matches file,87.5,87.5,0.0,True,"declared coverage CSV 75.0%, XLSX 100.0%","declared coverage CSV 75.0%, XLSX 100.0%",both
+B_bloodbanks_2023,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+B_bloodbanks_2023,Timeliness,T1 publication lag,54.7,54.65753424657534,0.042465753424664854,True,"created 2024-11-26, period ended 2023-12-31: 331 days","created 2024-11-26, period ended 2023-12-31: 331 days",both
+B_bloodbanks_2023,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-11-26, 744 days before 2026-12-10 (cycle 365 d)","last updated 2024-11-26, 744 days before 2026-12-10 (cycle 365 d)",both
+B_bloodbanks_2023,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+B_bloodbanks_2023,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+B_bloodbanks_2023,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+B_bloodbanks_2023,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+B_bloodbanks_2023,Validity,V2 plausible counts,96.8,96.82539682539682,0.025396825396825307,True,4 implausible of 126 filled cells,4 implausible of 126 filled cells,both
+B_bloodbanks_2023,Validity,V3 stored as plain numbers,100.0,100.0,0.0,True,0 of 126 value cells (CSV+XLSX) have thousands separators,0 of 126 value cells (CSV+XLSX) have thousands separators,both
+B_bloodbanks_2024,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 126 value cells,0 empty of 126 value cells,both
+B_bloodbanks_2024,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+B_bloodbanks_2024,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 63 value cells,0 differing of 63 value cells,both
+B_bloodbanks_2024,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+B_bloodbanks_2024,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,6/6 total checks pass,6/6 total checks pass,both
+B_bloodbanks_2024,Consistency,K4 metadata matches file,100.0,100.0,0.0,True,"declared coverage CSV 100.0%, XLSX 100.0%","declared coverage CSV 100.0%, XLSX 100.0%",both
+B_bloodbanks_2024,Consistency,K5 schema stable across years,33.3,33.333333333333336,0.033333333333338544,True,"same name as B_bloodbanks_2023: ['No. of transfused blood units']; renamed/new: ['No. of Investigations', 'No. of Blood Donors']",compared with B_bloodbanks_2023,both
+B_bloodbanks_2024,Timeliness,T1 publication lag,49.9,49.863013698630134,0.036986301369864805,True,"created 2026-01-01, period ended 2024-12-31: 366 days","created 2026-01-01, period ended 2024-12-31: 366 days",both
+B_bloodbanks_2024,Timeliness,T2 staleness vs frequency,100.0,100.0,0.0,True,"last updated 2026-01-08, 336 days before 2026-12-10 (cycle 365 d)","last updated 2026-01-08, 336 days before 2026-12-10 (cycle 365 d)",both
+B_bloodbanks_2024,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+B_bloodbanks_2024,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+B_bloodbanks_2024,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+B_bloodbanks_2024,Validity,V1 region in reference list,70.0,70.0,0.0,True,"14/20 match A; not matching: Madinah, Qassim, Asir, Hail, Northern Borders, Al Jouf","14/20 match A; not matching: Madinah, Qassim, Asir, Hail, Northern Borders, Al Jouf",both
+B_bloodbanks_2024,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 126 filled cells,0 implausible of 126 filled cells,both
+B_bloodbanks_2024,Validity,V3 stored as plain numbers,50.0,50.0,0.0,True,63 of 126 value cells (CSV+XLSX) have thousands separators,63 of 126 value cells (CSV+XLSX) have thousands separators,both
+C_emergency_2023_v1,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 210 value cells,0 empty of 210 value cells,both
+C_emergency_2023_v1,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+C_emergency_2023_v1,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 105 value cells,0 differing of 105 value cells,both
+C_emergency_2023_v1,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+C_emergency_2023_v1,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,52/52 total checks pass,52/52 total checks pass,both
+C_emergency_2023_v1,Consistency,K4 metadata matches file,83.3,83.33333333333333,0.03333333333333144,True,"declared coverage CSV 83.3%, XLSX 83.3%","declared coverage CSV 83.3%, XLSX 83.3%",both
+C_emergency_2023_v1,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+C_emergency_2023_v1,Timeliness,T1 publication lag,58.5,58.49315068493151,0.006849315068492956,True,"created 2024-10-29, period ended 2023-12-31: 303 days","created 2024-10-29, period ended 2023-12-31: 303 days",both
+C_emergency_2023_v1,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-10-30, 771 days before 2026-12-10 (cycle 365 d)","last updated 2024-10-30, 771 days before 2026-12-10 (cycle 365 d)",both
+C_emergency_2023_v1,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+C_emergency_2023_v1,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+C_emergency_2023_v1,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+C_emergency_2023_v1,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+C_emergency_2023_v1,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 210 filled cells,0 implausible of 210 filled cells,both
+C_emergency_2023_v1,Validity,V3 stored as plain numbers,100.0,100.0,0.0,True,0 of 210 value cells (CSV+XLSX) have thousands separators,0 of 210 value cells (CSV+XLSX) have thousands separators,both
+C_emergency_2023_v2,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 546 value cells,0 empty of 546 value cells,both
+C_emergency_2023_v2,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+C_emergency_2023_v2,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 273 value cells,0 differing of 273 value cells,both
+C_emergency_2023_v2,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+C_emergency_2023_v2,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,68/68 total checks pass,68/68 total checks pass,both
+C_emergency_2023_v2,Consistency,K4 metadata matches file,14.3,14.285714285714286,0.014285714285714235,True,"declared coverage CSV 14.3%, XLSX 14.3%","declared coverage CSV 14.3%, XLSX 14.3%",both
+C_emergency_2023_v2,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+C_emergency_2023_v2,Timeliness,T1 publication lag,16.6,16.57534246575343,0.0246575342465718,True,"created 2025-08-31, period ended 2023-12-31: 609 days","created 2025-08-31, period ended 2023-12-31: 609 days",both
+C_emergency_2023_v2,Timeliness,T2 staleness vs frequency,73.4,73.42465753424658,0.0246575342465718,True,"last updated 2025-09-04, 462 days before 2026-12-10 (cycle 365 d)","last updated 2025-09-04, 462 days before 2026-12-10 (cycle 365 d)",both
+C_emergency_2023_v2,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+C_emergency_2023_v2,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+C_emergency_2023_v2,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+C_emergency_2023_v2,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+C_emergency_2023_v2,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 546 filled cells,0 implausible of 546 filled cells,both
+C_emergency_2023_v2,Validity,V3 stored as plain numbers,68.5,68.4981684981685,0.0018315018315036014,True,172 of 546 value cells (CSV+XLSX) have thousands separators,172 of 546 value cells (CSV+XLSX) have thousands separators,both
+D_infectious_2023_part1,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 714 value cells,0 empty of 714 value cells,both
+D_infectious_2023_part1,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+D_infectious_2023_part1,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 357 value cells,0 differing of 357 value cells,both
+D_infectious_2023_part1,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+D_infectious_2023_part1,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,34/34 total checks pass,34/34 total checks pass,both
+D_infectious_2023_part1,Consistency,K4 metadata matches file,61.1,61.111111111111114,0.011111111111112848,True,"declared coverage CSV 61.1%, XLSX 61.1%","declared coverage CSV 61.1%, XLSX 61.1%",both
+D_infectious_2023_part1,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+D_infectious_2023_part1,Timeliness,T1 publication lag,64.4,64.38356164383562,0.016438356164385937,True,"created 2024-09-16, period ended 2023-12-31: 260 days","created 2024-09-16, period ended 2023-12-31: 260 days",both
+D_infectious_2023_part1,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)","last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)",both
+D_infectious_2023_part1,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+D_infectious_2023_part1,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+D_infectious_2023_part1,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+D_infectious_2023_part1,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+D_infectious_2023_part1,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 714 filled cells,0 implausible of 714 filled cells,both
+D_infectious_2023_part1,Validity,V3 stored as plain numbers,98.3,98.31932773109243,0.019327731092431577,True,12 of 714 value cells (CSV+XLSX) have thousands separators,12 of 714 value cells (CSV+XLSX) have thousands separators,both
+D_infectious_2023_part2,Completeness,C1 value cells filled,99.7,99.65986394557824,0.040136054421765266,True,2 empty of 588 value cells,2 empty of 588 value cells,both
+D_infectious_2023_part2,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+D_infectious_2023_part2,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 294 value cells,0 differing of 294 value cells,both
+D_infectious_2023_part2,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+D_infectious_2023_part2,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,28/28 total checks pass,28/28 total checks pass,both
+D_infectious_2023_part2,Consistency,K4 metadata matches file,36.7,36.66666666666667,0.03333333333333144,True,"declared coverage CSV 40.0%, XLSX 33.3%","declared coverage CSV 40.0%, XLSX 33.3%",both
+D_infectious_2023_part2,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+D_infectious_2023_part2,Timeliness,T1 publication lag,60.4,60.41095890410959,0.010958904109592993,True,"created 2024-10-15, period ended 2023-12-31: 289 days","created 2024-10-15, period ended 2023-12-31: 289 days",both
+D_infectious_2023_part2,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-10-15, 786 days before 2026-12-10 (cycle 365 d)","last updated 2024-10-15, 786 days before 2026-12-10 (cycle 365 d)",both
+D_infectious_2023_part2,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+D_infectious_2023_part2,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+D_infectious_2023_part2,Uniqueness,U3 not a re-publication,100.0,100.0,0.0,True,no identical earlier dataset,no identical earlier dataset,both
+D_infectious_2023_part2,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+D_infectious_2023_part2,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 586 filled cells,0 implausible of 586 filled cells,both
+D_infectious_2023_part2,Validity,V3 stored as plain numbers,99.5,99.48979591836735,0.010204081632650741,True,3 of 588 value cells (CSV+XLSX) have thousands separators,3 of 588 value cells (CSV+XLSX) have thousands separators,both
+D_infectious_2023_part3,Completeness,C1 value cells filled,100.0,100.0,0.0,True,0 empty of 714 value cells,0 empty of 714 value cells,both
+D_infectious_2023_part3,Completeness,C2 metadata filled,85.7,85.71428571428571,0.014285714285705353,True,"empty: spatial_coverage_en, spatial_coverage_ar","empty: spatial_coverage_en, spatial_coverage_ar",both
+D_infectious_2023_part3,Consistency,K1 CSV = XLSX values,100.0,100.0,0.0,True,0 differing of 357 value cells,0 differing of 357 value cells,both
+D_infectious_2023_part3,Consistency,K2 CSV = XLSX headers,100.0,100.0,0.0,True,different: none,different: none,both
+D_infectious_2023_part3,Consistency,K3 totals reconcile,100.0,100.0,0.0,True,34/34 total checks pass,34/34 total checks pass,both
+D_infectious_2023_part3,Consistency,K4 metadata matches file,5.6,5.555555555555555,0.04444444444444429,True,"declared coverage CSV 5.6%, XLSX 5.6%","declared coverage CSV 5.6%, XLSX 5.6%",both
+D_infectious_2023_part3,Consistency,K5 schema stable across years,,,,True,N/A - no previous edition in this collection,N/A - no previous edition in this collection,both
+D_infectious_2023_part3,Timeliness,T1 publication lag,56.4,56.43835616438356,0.03835616438356482,True,"created 2024-11-13, period ended 2023-12-31: 318 days","created 2024-11-13, period ended 2023-12-31: 318 days",both
+D_infectious_2023_part3,Timeliness,T2 staleness vs frequency,0.0,0.0,0.0,True,"last updated 2024-11-13, 757 days before 2026-12-10 (cycle 365 d)","last updated 2024-11-13, 757 days before 2026-12-10 (cycle 365 d)",both
+D_infectious_2023_part3,Uniqueness,U1 no duplicate rows,100.0,100.0,0.0,True,0 duplicate rows,0 duplicate rows,both
+D_infectious_2023_part3,Uniqueness,U2 no duplicate regions,100.0,100.0,0.0,True,0 duplicate region names,0 duplicate region names,both
+D_infectious_2023_part3,Uniqueness,U3 not a re-publication,0.0,0.0,0.0,True,identical to earlier D_infectious_2023_part1 (created 2024-11-13),identical to earlier D_infectious_2023_part1 (created 2024-11-13),both
+D_infectious_2023_part3,Validity,V1 region in reference list,95.0,95.0,0.0,True,19/20 match A; not matching: Northern Borders,19/20 match A; not matching: Northern Borders,both
+D_infectious_2023_part3,Validity,V2 plausible counts,100.0,100.0,0.0,True,0 implausible of 714 filled cells,0 implausible of 714 filled cells,both
+D_infectious_2023_part3,Validity,V3 stored as plain numbers,100.0,100.0,0.0,True,0 of 714 value cells (CSV+XLSX) have thousands separators,0 of 714 value cells (CSV+XLSX) have thousands separators,both

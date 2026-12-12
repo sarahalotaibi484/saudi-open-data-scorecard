@@ -1,0 +1,17 @@
+﻿folder,file,ext,bytes,sha256_12,folder_status,encoding,sheets,rows,cols
+A_population_2022,Population By Health Regions and Nationality 2022.csv,.csv,1011,e8a4a1f1b200,OK,utf-8-sig,,23,4
+A_population_2022,Population By Health Regions and Nationality 2022G.xlsx,.xlsx,15831,e36594730546,OK,,Sheet1,23,4
+B_bloodbanks_2023,Activities at MoH Blood Banks by Health Region.xlsx,.xlsx,9051,fc81af12c5a7,OK,,Sheet1,21,4
+B_bloodbanks_2023,Activities at MoH Blood Banks by Health Regions.csv,.csv,681,c3d62b52feb9,OK,utf-8-sig,,21,4
+B_bloodbanks_2024,Activities at MoH Blood Banks 2024.xlsx,.xlsx,10541,6d0118cb8a3b,OK,,Sheet1,21,4
+B_bloodbanks_2024,Activities at MoH Blood Banks.csv,.csv,854,cfb00ae32fb7,OK,utf-8-sig,,21,4
+C_emergency_2023_v1,Medical Emergency Encounters in MOH Hospitals.csv,.csv,982,27150b06970d,OK,utf-8-sig,,21,6
+C_emergency_2023_v1,Medical Emergency Encounters in the MOH Hospitals.xlsx,.xlsx,9283,419df1220901,OK,,Sheet1,21,6
+C_emergency_2023_v2,Medical Emergency Encounters in the MOH Hospital.xlsx,.xlsx,11399,18c38a0414d2,OK,,Sheet1,21,14
+C_emergency_2023_v2,Medical Emergency Encounters in the MOH Hospitals.csv,.csv,2181,a80d7e4275ac,OK,utf-8-sig,,21,14
+D_infectious_2023_part1,Notifiable Infectious Diseases by Health Region.xlsx,.xlsx,12039,1652e05b6cdf,OK,,Sheet1,23,18
+D_infectious_2023_part1,Notifiable Infectious Diseases with Health Region.csv,.csv,1564,688af2da02da,OK,utf-8-sig,,23,19
+D_infectious_2023_part2,Notifiable Infectious Diseases by Health R 2023.csv,.csv,1615,05fd3adaad66,OK,utf-8-sig,,47,16
+D_infectious_2023_part2,Notifiable Infectious Diseases by Health Region.xlsx,.xlsx,11833,004d37e5b8f9,OK,,Sheet1,21,15
+D_infectious_2023_part3,Reported Cases of Notifiable Infectious Disease.csv,.csv,1367,f0e6789994c9,OK,utf-8-sig,,21,18
+D_infectious_2023_part3,Reported Cases of Notifiable Infectious Diseases.xlsx,.xlsx,9969,d62789b567a8,OK,,Sheet1,21,18

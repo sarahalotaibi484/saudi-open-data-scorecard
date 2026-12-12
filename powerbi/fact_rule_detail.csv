@@ -1,0 +1,121 @@
+﻿dataset,dimension,rule_id,rule,score,applicable,passed_fully,detail,as_of
+A_population_2022,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 126 value cells,2026-12-10
+A_population_2022,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+B_bloodbanks_2023,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 126 value cells,2026-12-10
+B_bloodbanks_2023,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+B_bloodbanks_2024,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 126 value cells,2026-12-10
+B_bloodbanks_2024,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+C_emergency_2023_v1,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 210 value cells,2026-12-10
+C_emergency_2023_v1,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+C_emergency_2023_v2,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 546 value cells,2026-12-10
+C_emergency_2023_v2,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+D_infectious_2023_part1,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 714 value cells,2026-12-10
+D_infectious_2023_part1,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+D_infectious_2023_part2,Completeness,C1,C1 value cells filled,99.7,True,False,2 empty of 588 value cells,2026-12-10
+D_infectious_2023_part2,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+D_infectious_2023_part3,Completeness,C1,C1 value cells filled,100.0,True,True,0 empty of 714 value cells,2026-12-10
+D_infectious_2023_part3,Completeness,C2,C2 metadata filled,85.7,True,False,"empty: spatial_coverage_en, spatial_coverage_ar",2026-12-10
+A_population_2022,Validity,V1,V1 region in reference list,100.0,True,True,20/20 match A; not matching: none,2026-12-10
+A_population_2022,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 126 filled cells,2026-12-10
+A_population_2022,Validity,V3,V3 stored as plain numbers,50.0,True,False,63 of 126 value cells (CSV+XLSX) have thousands separators,2026-12-10
+B_bloodbanks_2023,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+B_bloodbanks_2023,Validity,V2,V2 plausible counts,96.8,True,False,4 implausible of 126 filled cells,2026-12-10
+B_bloodbanks_2023,Validity,V3,V3 stored as plain numbers,100.0,True,True,0 of 126 value cells (CSV+XLSX) have thousands separators,2026-12-10
+B_bloodbanks_2024,Validity,V1,V1 region in reference list,70.0,True,False,"14/20 match A; not matching: Madinah, Qassim, Asir, Hail, Northern Borders, Al Jouf",2026-12-10
+B_bloodbanks_2024,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 126 filled cells,2026-12-10
+B_bloodbanks_2024,Validity,V3,V3 stored as plain numbers,50.0,True,False,63 of 126 value cells (CSV+XLSX) have thousands separators,2026-12-10
+C_emergency_2023_v1,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+C_emergency_2023_v1,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 210 filled cells,2026-12-10
+C_emergency_2023_v1,Validity,V3,V3 stored as plain numbers,100.0,True,True,0 of 210 value cells (CSV+XLSX) have thousands separators,2026-12-10
+C_emergency_2023_v2,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+C_emergency_2023_v2,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 546 filled cells,2026-12-10
+C_emergency_2023_v2,Validity,V3,V3 stored as plain numbers,68.5,True,False,172 of 546 value cells (CSV+XLSX) have thousands separators,2026-12-10
+D_infectious_2023_part1,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+D_infectious_2023_part1,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 714 filled cells,2026-12-10
+D_infectious_2023_part1,Validity,V3,V3 stored as plain numbers,98.3,True,False,12 of 714 value cells (CSV+XLSX) have thousands separators,2026-12-10
+D_infectious_2023_part2,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+D_infectious_2023_part2,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 586 filled cells,2026-12-10
+D_infectious_2023_part2,Validity,V3,V3 stored as plain numbers,99.5,True,False,3 of 588 value cells (CSV+XLSX) have thousands separators,2026-12-10
+D_infectious_2023_part3,Validity,V1,V1 region in reference list,95.0,True,False,19/20 match A; not matching: Northern Borders,2026-12-10
+D_infectious_2023_part3,Validity,V2,V2 plausible counts,100.0,True,True,0 implausible of 714 filled cells,2026-12-10
+D_infectious_2023_part3,Validity,V3,V3 stored as plain numbers,100.0,True,True,0 of 714 value cells (CSV+XLSX) have thousands separators,2026-12-10
+A_population_2022,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+A_population_2022,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+A_population_2022,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+B_bloodbanks_2023,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+B_bloodbanks_2023,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+B_bloodbanks_2023,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+B_bloodbanks_2024,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+B_bloodbanks_2024,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+B_bloodbanks_2024,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+C_emergency_2023_v1,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+C_emergency_2023_v1,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+C_emergency_2023_v1,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+C_emergency_2023_v2,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+C_emergency_2023_v2,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+C_emergency_2023_v2,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+D_infectious_2023_part1,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+D_infectious_2023_part1,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+D_infectious_2023_part1,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+D_infectious_2023_part2,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+D_infectious_2023_part2,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+D_infectious_2023_part2,Uniqueness,U3,U3 not a re-publication,100.0,True,True,no identical earlier dataset,2026-12-10
+D_infectious_2023_part3,Uniqueness,U1,U1 no duplicate rows,100.0,True,True,0 duplicate rows,2026-12-10
+D_infectious_2023_part3,Uniqueness,U2,U2 no duplicate regions,100.0,True,True,0 duplicate region names,2026-12-10
+D_infectious_2023_part3,Uniqueness,U3,U3 not a re-publication,0.0,True,False,identical to earlier D_infectious_2023_part1 (created 2024-11-13),2026-12-10
+A_population_2022,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 63 value cells,2026-12-10
+A_population_2022,Consistency,K2,K2 CSV = XLSX headers,75.0,True,False,different: 'Non Saudi' vs ' Non Saudi',2026-12-10
+A_population_2022,Consistency,K3,K3 totals reconcile,100.0,True,True,48/48 total checks pass,2026-12-10
+A_population_2022,Consistency,K4,K4 metadata matches file,100.0,True,True,"declared coverage CSV 100.0%, XLSX 100.0%",2026-12-10
+B_bloodbanks_2023,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 63 value cells,2026-12-10
+B_bloodbanks_2023,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+B_bloodbanks_2023,Consistency,K3,K3 totals reconcile,100.0,True,True,6/6 total checks pass,2026-12-10
+B_bloodbanks_2023,Consistency,K4,K4 metadata matches file,87.5,True,False,"declared coverage CSV 75.0%, XLSX 100.0%",2026-12-10
+B_bloodbanks_2024,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 63 value cells,2026-12-10
+B_bloodbanks_2024,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+B_bloodbanks_2024,Consistency,K3,K3 totals reconcile,100.0,True,True,6/6 total checks pass,2026-12-10
+B_bloodbanks_2024,Consistency,K4,K4 metadata matches file,100.0,True,True,"declared coverage CSV 100.0%, XLSX 100.0%",2026-12-10
+C_emergency_2023_v1,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 105 value cells,2026-12-10
+C_emergency_2023_v1,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+C_emergency_2023_v1,Consistency,K3,K3 totals reconcile,100.0,True,True,52/52 total checks pass,2026-12-10
+C_emergency_2023_v1,Consistency,K4,K4 metadata matches file,83.3,True,False,"declared coverage CSV 83.3%, XLSX 83.3%",2026-12-10
+C_emergency_2023_v2,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 273 value cells,2026-12-10
+C_emergency_2023_v2,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+C_emergency_2023_v2,Consistency,K3,K3 totals reconcile,100.0,True,True,68/68 total checks pass,2026-12-10
+C_emergency_2023_v2,Consistency,K4,K4 metadata matches file,14.3,True,False,"declared coverage CSV 14.3%, XLSX 14.3%",2026-12-10
+D_infectious_2023_part1,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 357 value cells,2026-12-10
+D_infectious_2023_part1,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+D_infectious_2023_part1,Consistency,K3,K3 totals reconcile,100.0,True,True,34/34 total checks pass,2026-12-10
+D_infectious_2023_part1,Consistency,K4,K4 metadata matches file,61.1,True,False,"declared coverage CSV 61.1%, XLSX 61.1%",2026-12-10
+D_infectious_2023_part2,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 294 value cells,2026-12-10
+D_infectious_2023_part2,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+D_infectious_2023_part2,Consistency,K3,K3 totals reconcile,100.0,True,True,28/28 total checks pass,2026-12-10
+D_infectious_2023_part2,Consistency,K4,K4 metadata matches file,36.7,True,False,"declared coverage CSV 40.0%, XLSX 33.3%",2026-12-10
+D_infectious_2023_part3,Consistency,K1,K1 CSV = XLSX values,100.0,True,True,0 differing of 357 value cells,2026-12-10
+D_infectious_2023_part3,Consistency,K2,K2 CSV = XLSX headers,100.0,True,True,different: none,2026-12-10
+D_infectious_2023_part3,Consistency,K3,K3 totals reconcile,100.0,True,True,34/34 total checks pass,2026-12-10
+D_infectious_2023_part3,Consistency,K4,K4 metadata matches file,5.6,True,False,"declared coverage CSV 5.6%, XLSX 5.6%",2026-12-10
+A_population_2022,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+B_bloodbanks_2023,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+B_bloodbanks_2024,Consistency,K5,K5 schema stable across years,33.3,True,False,"same name as B_bloodbanks_2023: ['No. of transfused blood units']; renamed/new: ['No. of Investigations', 'No. of Blood Donors']",2026-12-10
+C_emergency_2023_v1,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+C_emergency_2023_v2,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+D_infectious_2023_part1,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+D_infectious_2023_part2,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+D_infectious_2023_part3,Consistency,K5,K5 schema stable across years,,False,False,N/A - no previous edition in this collection,2026-12-10
+A_population_2022,Timeliness,T1,T1 publication lag,14.9,True,False,"created 2024-09-12, period ended 2022-12-31: 621 days",2026-12-10
+A_population_2022,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)",2026-12-10
+B_bloodbanks_2023,Timeliness,T1,T1 publication lag,54.7,True,False,"created 2024-11-26, period ended 2023-12-31: 331 days",2026-12-10
+B_bloodbanks_2023,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-11-26, 744 days before 2026-12-10 (cycle 365 d)",2026-12-10
+B_bloodbanks_2024,Timeliness,T1,T1 publication lag,49.9,True,False,"created 2026-01-01, period ended 2024-12-31: 366 days",2026-12-10
+B_bloodbanks_2024,Timeliness,T2,T2 staleness vs frequency,100.0,True,True,"last updated 2026-01-08, 336 days before 2026-12-10 (cycle 365 d)",2026-12-10
+C_emergency_2023_v1,Timeliness,T1,T1 publication lag,58.5,True,False,"created 2024-10-29, period ended 2023-12-31: 303 days",2026-12-10
+C_emergency_2023_v1,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-10-30, 771 days before 2026-12-10 (cycle 365 d)",2026-12-10
+C_emergency_2023_v2,Timeliness,T1,T1 publication lag,16.6,True,False,"created 2025-08-31, period ended 2023-12-31: 609 days",2026-12-10
+C_emergency_2023_v2,Timeliness,T2,T2 staleness vs frequency,73.4,True,False,"last updated 2025-09-04, 462 days before 2026-12-10 (cycle 365 d)",2026-12-10
+D_infectious_2023_part1,Timeliness,T1,T1 publication lag,64.4,True,False,"created 2024-09-16, period ended 2023-12-31: 260 days",2026-12-10
+D_infectious_2023_part1,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-09-16, 815 days before 2026-12-10 (cycle 365 d)",2026-12-10
+D_infectious_2023_part2,Timeliness,T1,T1 publication lag,60.4,True,False,"created 2024-10-15, period ended 2023-12-31: 289 days",2026-12-10
+D_infectious_2023_part2,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-10-15, 786 days before 2026-12-10 (cycle 365 d)",2026-12-10
+D_infectious_2023_part3,Timeliness,T1,T1 publication lag,56.4,True,False,"created 2024-11-13, period ended 2023-12-31: 318 days",2026-12-10
+D_infectious_2023_part3,Timeliness,T2,T2 staleness vs frequency,0.0,True,False,"last updated 2024-11-13, 757 days before 2026-12-10 (cycle 365 d)",2026-12-10

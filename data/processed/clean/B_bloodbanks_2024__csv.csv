@@ -1,0 +1,22 @@
+﻿region,is_total,No. of Investigations,No. of Blood Donors,No. of transfused blood units
+Riyadh,False,825712.0,89478.0,70578.0
+The Holy Capital,False,470040.0,51597.0,52133.0
+Jeddah,False,489524.0,46997.0,33189.0
+Ta`if,False,154384.0,14312.0,9249.0
+Madinah,False,368580.0,36773.0,21961.0
+Qassim,False,227360.0,22736.0,22083.0
+Eastern,False,454879.0,45634.0,45031.0
+Al-Ahsa,False,164437.0,20020.0,18918.0
+Hafr Al-Baten,False,63620.0,6420.0,3854.0
+Asir,False,134249.0,23073.0,20093.0
+Bishah,False,51008.0,5264.0,4749.0
+Tabouk,False,108528.0,10762.0,7901.0
+Hail,False,113689.0,12027.0,9159.0
+Northern Borders,False,70127.0,7074.0,4510.0
+Jazan,False,369550.0,40160.0,32425.0
+Najran,False,97611.0,10843.0,6425.0
+Al-Bahah,False,74409.0,8968.0,6504.0
+Al Jouf,False,53791.0,8242.0,9125.0
+Qurayyat,False,37655.0,4024.0,2799.0
+Qunfudah,False,32930.0,6526.0,4734.0
+Total,True,4362083.0,470930.0,385420.0

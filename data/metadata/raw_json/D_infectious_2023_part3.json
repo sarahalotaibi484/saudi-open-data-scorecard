@@ -1,0 +1,133 @@
+{
+ "createdAt": "2024-11-13 12:00:02",
+ "updatedAt": "2024-11-13 12:09:22",
+ "datasetID": "eebbefe8-604c-4777-afd1-009a7c805cb4",
+ "titleEn": "Reported Cases of  Notifiable Infectious Diseases by Health Region 2023G",
+ "titleAr": "حالات الأمراض المعدية المبلغة خلال 2023 م حسب المنطقة الصحية",
+ "descriptionAr": "حالات الأمراض المعدية المبلغة خلال 2023 م حسب المنطقة الصحية",
+ "descriptionEn": "Reported Cases of  Notifiable Infectious Diseases by Health Region, 2023G",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2023-01-01",
+  "toDate": "2023-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2024-11-13 12:09:22",
+   "updatedAt": "2024-11-13 12:09:22",
+   "datasetID": "eebbefe8-604c-4777-afd1-009a7c805cb4",
+   "resourceID": "34916a0a-d9e5-4194-abca-6cc5836fa6ce",
+   "name": "Reported Cases of  Notifiable Infectious Diseases",
+   "descriptionEn": "Reported Cases of  Notifiable Infectious Diseases by Health Region, 2023G",
+   "descriptionAr": "حالات الأمراض المعدية المبلغة خلال 2023 م حسب المنطقة الصحية\n",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "4354d964-da42-4cb4-8ec5-00e24b588c1c",
+     "resourceID": null,
+     "name": "Hepatitis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "3704ad64-a513-4f3a-a986-034674b8ec04",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/eebbefe8-604c-4777-afd1-009a7c805cb4/v1/Reported Cases of  Notifiable Infectious Diseases.xlsx",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2024-11-13 12:09:22",
+   "updatedAt": "2024-11-13 12:09:22",
+   "datasetID": "eebbefe8-604c-4777-afd1-009a7c805cb4",
+   "resourceID": "c6d7f809-8894-4105-a45b-ab6ef61685a6",
+   "name": "Reported Cases of  Notifiable Infectious Disease",
+   "descriptionEn": "\nReported Cases of  Notifiable Infectious Diseases by Health Region, 2023G",
+   "descriptionAr": "حالات الأمراض المعدية المبلغة خلال 2023 م حسب المنطقة الصحية\n",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "9eec43ff-c7cc-4823-ba40-0e414eed143f",
+     "resourceID": null,
+     "name": "Hepatitis",
+     "type": "numeric"
+    },
+    {
+     "columnID": "1c2988ce-6274-43f8-905e-bb01fa06b561",
+     "resourceID": null,
+     "name": "Health region",
+     "type": "text"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/eebbefe8-604c-4777-afd1-009a7c805cb4/v1/Reported Cases of  Notifiable Infectious Disease.csv",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "43708c38-792d-4434-a4f2-37cd8dcdfadc",
+   "name": "Reported Cases of  Notifiable Infectious Diseases "
+  },
+  {
+   "tagID": "a63ba5c5-5b02-4756-a172-c6c84499f1d9",
+   "name": "Reported Cases o "
+  },
+  {
+   "tagID": "1ba08f34-b448-4f84-a87e-d7765f46f3ca",
+   "name": "Notifiable Infectious Diseases"
+  },
+  {
+   "tagID": "d7b1c9a4-e59f-4d01-8eec-0552ede158d5",
+   "name": "Health Region"
+  },
+  {
+   "tagID": "1cc8bc03-e6ac-43ee-b2fd-4061c2c27c5a",
+   "name": "حالات الأمراض المعدية المبلغة"
+  },
+  {
+   "tagID": "168844a4-33e0-48bc-9462-0508619a8303",
+   "name": "حالات الأمراض المعدية "
+  },
+  {
+   "tagID": "223ffe4a-402a-4941-8fff-ea3cd2aedceb",
+   "name": "حسب المنطقة الصحية"
+  },
+  {
+   "tagID": "f3622359-57d6-473d-9f44-d960c103f385",
+   "name": "الأمراض المعدية المبلغة"
+  },
+  {
+   "tagID": "9536d3bf-0451-46d2-b99f-028bd55f69dd",
+   "name": "الأمراض المعدية "
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

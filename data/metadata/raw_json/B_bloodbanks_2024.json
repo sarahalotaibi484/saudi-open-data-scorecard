@@ -1,0 +1,154 @@
+{
+ "createdAt": "2026-01-01 10:37:17",
+ "updatedAt": "2026-01-08 15:28:14",
+ "datasetID": "618e48ec-88b5-49f7-8989-21c8216e7782",
+ "titleEn": "Activities at MoH Blood Banks by Health Region 2024",
+ "titleAr": "أنشطة بنوك الدم بوزارة الصحة حسب المنطقة الصحية عام 2024م",
+ "descriptionAr": "تجدون في هذه البيانات إحصائيات عن أنشطة بنوك الدم بوزارة الصحة حسب المنطقة الصحية عام 2024م.",
+ "descriptionEn": "In this data you will find statistics on the activities of blood banks in the Ministry of Health by health region in 2024 AD.",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2024-01-01",
+  "toDate": "2024-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2026-01-08 15:28:14",
+   "updatedAt": "2026-01-08 15:28:14",
+   "datasetID": "618e48ec-88b5-49f7-8989-21c8216e7782",
+   "resourceID": "6ce1c00a-f85f-4856-aba3-1976a293c354",
+   "name": "Activities at MoH Blood Banks 2024",
+   "descriptionEn": "In this data you will find statistics on the activities of blood banks in the Ministry of Health by health region in 2024 AD.",
+   "descriptionAr": "تجدون في هذه البيانات إحصائيات عن أنشطة بنوك الدم بوزارة الصحة حسب المنطقة الصحية عام 2024م.",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "e3229236-629a-4786-bab3-1bcd77968abf",
+     "resourceID": null,
+     "name": "No. of transfused blood units",
+     "type": "numeric"
+    },
+    {
+     "columnID": "e64fffaf-2cc8-4dcb-900e-9ddfbd217cc0",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "8eb18797-a185-4474-8786-c7e58811f5dd",
+     "resourceID": null,
+     "name": "No. of  Investigations",
+     "type": "numeric"
+    },
+    {
+     "columnID": "c0e7645e-d5e6-44a0-a975-ecdedb43b10a",
+     "resourceID": null,
+     "name": "No. of Blood Donors",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/618e48ec-88b5-49f7-8989-21c8216e7782/v1/Activities at MoH Blood Banks 2024.xlsx",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2026-01-08 15:28:14",
+   "updatedAt": "2026-01-08 15:28:14",
+   "datasetID": "618e48ec-88b5-49f7-8989-21c8216e7782",
+   "resourceID": "cce7f7b8-7d7f-40c1-a386-71c768ba78a6",
+   "name": "Activities at MoH Blood Banks",
+   "descriptionEn": "In this data you will find statistics on the activities of blood banks in the Ministry of Health by health region in 2024 AD.",
+   "descriptionAr": "تجدون في هذه البيانات إحصائيات عن أنشطة بنوك الدم بوزارة الصحة حسب المنطقة الصحية عام 2024م.",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "a52352c1-5129-465f-92eb-0f14cb20aea0",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "93f6f6fb-4126-45e9-b850-2c115d71ff38",
+     "resourceID": null,
+     "name": "No. of transfused blood units",
+     "type": "numeric"
+    },
+    {
+     "columnID": "bccee2cc-2e97-470d-905d-40efb67a463c",
+     "resourceID": null,
+     "name": "No. of Blood Donors",
+     "type": "numeric"
+    },
+    {
+     "columnID": "2c44da9f-ce31-4963-b87b-abfe84f90ee3",
+     "resourceID": null,
+     "name": "No. of  Investigations",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/618e48ec-88b5-49f7-8989-21c8216e7782/v1/Activities at MoH Blood Banks.csv",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "f46873c6-1efb-4cef-bb87-ac70fa9556e8",
+   "titleEn": "statistics",
+   "titleAr": "أحصائيات",
+   "name": "statistics",
+   "descriptionEn": "statistics",
+   "descriptionAr": "أحصائيات",
+   "noDatasets": 3630
+  },
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "33c76b96-fb88-4ee1-aa5a-cff3d4fe5196",
+   "name": "بنوك الدم"
+  },
+  {
+   "tagID": "1223a55d-3a04-403f-ab37-2dc093da243f",
+   "name": "عام 2024م"
+  },
+  {
+   "tagID": "9223bc9e-9c49-4a2f-ab92-ed845f7d0bdd",
+   "name": "أنشطة بنوك الدم "
+  },
+  {
+   "tagID": "0e3cca2a-119d-400f-9424-2d105e44a778",
+   "name": "Activities at MoH Blood Banks"
+  },
+  {
+   "tagID": "b5ea367d-2839-4c37-bc06-14df2d041359",
+   "name": "2024"
+  },
+  {
+   "tagID": "c4662cf7-06ad-49e3-b200-3b8a8aa6ac08",
+   "name": "Blood Banks by Health Region"
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

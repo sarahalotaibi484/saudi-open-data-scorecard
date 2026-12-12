@@ -1,0 +1,178 @@
+{
+ "createdAt": "2025-08-31 10:55:17",
+ "updatedAt": "2025-09-04 14:40:47",
+ "datasetID": "1e18687f-bd5a-4635-a5dc-f7906b2f89d9",
+ "titleEn": "Medical Emergency Encounters in the MOH Hospitals by Sex Nationality and Health Region ",
+ "titleAr": "زيارات مراجعي الطوارئ المرضية بمستشفيات وزارة الصحة حسب الجنس والجنسية والمنطقة الصحية عام 2023",
+ "descriptionAr": "توجد في هذه البيانات احصائيات عن زيارات مراجعي الطوارئ المرضية بمستشفيات وزارة الصحة حسب الجنس والجنسية والمنطقة الصحية عام 2023م",
+ "descriptionEn": "This data contains statistics on emergency room visits to Ministry of Health hospitals by gender, nationality, and health region in 2023.",
+ "publisherId": "c43616c3-f3ac-41b9-bbad-040670bc396d",
+ "publisherNameEn": "ministry of health",
+ "publisherNameAr": "وزارة الصحة",
+ "sourceLink": "https://www.moh.gov.sa/Pages/Default.aspx",
+ "updateFrequency": "YEARLY",
+ "status": "APPROVED",
+ "language": "English",
+ "timePeriod": {
+  "fromDate": "2023-01-01",
+  "toDate": "2023-12-31"
+ },
+ "spatialCoverageAr": "",
+ "spatialCoverageEn": "",
+ "spatialCoverageType": null,
+ "isPrivate": null,
+ "resources": [
+  {
+   "createdAt": "2025-09-04 14:40:47",
+   "updatedAt": "2025-09-04 14:40:47",
+   "datasetID": "1e18687f-bd5a-4635-a5dc-f7906b2f89d9",
+   "resourceID": "b44fa448-5f26-41c4-832b-5e0efbe962a6",
+   "name": "Medical Emergency Encounters in the MOH Hospital",
+   "descriptionEn": "This data contains statistics on emergency room visits to Ministry of Health hospitals by gender, nationality, and health region in 2023.",
+   "descriptionAr": "توجد في هذه البيانات احصائيات عن زيارات مراجعي الطوارئ المرضية بمستشفيات وزارة الصحة حسب الجنس والجنسية والمنطقة الصحية عام 2023م",
+   "format": "XLSX",
+   "columns": [
+    {
+     "columnID": "75c853f0-ff13-4806-8866-105274ca8851",
+     "resourceID": null,
+     "name": "Non-Saudi Female ",
+     "type": "numeric"
+    },
+    {
+     "columnID": "e1f22502-7075-4872-80c0-40db1d638665",
+     "resourceID": null,
+     "name": "Total",
+     "type": "numeric"
+    },
+    {
+     "columnID": "462d2034-d894-469d-af05-4880501b3e08",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "c320abbc-497e-44e2-a968-6e6baba64b5e",
+     "resourceID": null,
+     "name": "Saudi Female",
+     "type": "numeric"
+    },
+    {
+     "columnID": "5eb7a64b-ada7-4304-b536-6f3f1304d630",
+     "resourceID": null,
+     "name": "Saudi Male",
+     "type": "numeric"
+    },
+    {
+     "columnID": "7543ef82-7be8-4229-8d9a-b49832cbc067",
+     "resourceID": null,
+     "name": "Non-Saudi Female ",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/1e18687f-bd5a-4635-a5dc-f7906b2f89d9/v1/Medical Emergency Encounters in the MOH Hospital.xlsx",
+   "file": null,
+   "isParsable": true
+  },
+  {
+   "createdAt": "2025-09-04 14:40:47",
+   "updatedAt": "2025-09-04 14:40:47",
+   "datasetID": "1e18687f-bd5a-4635-a5dc-f7906b2f89d9",
+   "resourceID": "f9cd00db-6f1a-4e32-9935-cdcafbd49cfb",
+   "name": "Medical Emergency Encounters in the MOH Hospitals",
+   "descriptionEn": "This data contains statistics on emergency room visits to Ministry of Health hospitals by gender, nationality, and health region in 2023.",
+   "descriptionAr": "توجد في هذه البيانات احصائيات عن زيارات مراجعي الطوارئ المرضية بمستشفيات وزارة الصحة حسب الجنس والجنسية والمنطقة الصحية عام 2023م",
+   "format": "CSV",
+   "columns": [
+    {
+     "columnID": "57b1d502-d31e-4f88-9b75-227ba02cdc55",
+     "resourceID": null,
+     "name": "Non-Saudi Male",
+     "type": "numeric"
+    },
+    {
+     "columnID": "a1b0d636-2b5e-40e5-803f-94aac3b8dfb0",
+     "resourceID": null,
+     "name": "Health Region",
+     "type": "text"
+    },
+    {
+     "columnID": "d50a5b43-83f7-41e0-880a-af6ece400b38",
+     "resourceID": null,
+     "name": "Saudi Male",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f203eff1-6eb1-4b1d-bbdd-b2cbf153d178",
+     "resourceID": null,
+     "name": "Saudi Female",
+     "type": "numeric"
+    },
+    {
+     "columnID": "843929aa-553f-4161-8b53-c3f4dc86810b",
+     "resourceID": null,
+     "name": "Total",
+     "type": "numeric"
+    },
+    {
+     "columnID": "f179ba9e-c918-41bf-9b64-e67c64d2e89e",
+     "resourceID": null,
+     "name": "Non-Saudi Female ",
+     "type": "numeric"
+    }
+   ],
+   "url": "c43616c3-f3ac-41b9-bbad-040670bc396d/1e18687f-bd5a-4635-a5dc-f7906b2f89d9/v1/Medical Emergency Encounters in the MOH Hospitals.csv",
+   "file": null,
+   "isParsable": true
+  }
+ ],
+ "type": "FILE",
+ "categories": [
+  {
+   "categoryID": "f46873c6-1efb-4cef-bb87-ac70fa9556e8",
+   "titleEn": "statistics",
+   "titleAr": "أحصائيات",
+   "name": "statistics",
+   "descriptionEn": "statistics",
+   "descriptionAr": "أحصائيات",
+   "noDatasets": 3630
+  },
+  {
+   "categoryID": "f8576c35-7cb3-4096-b808-be588c1c0dc0",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "name": "health",
+   "descriptionEn": "Health",
+   "descriptionAr": "الصحة",
+   "noDatasets": 2549
+  }
+ ],
+ "tags": [
+  {
+   "tagID": "9f569ed6-d68b-42f7-9fd1-88c35771d633",
+   "name": "moh"
+  },
+  {
+   "tagID": "c9236069-5172-425a-95a8-77596c3d7be4",
+   "name": "Emergency"
+  },
+  {
+   "tagID": "6bcee579-8f7d-41e0-ab55-fe9d6420a3bd",
+   "name": "hospitals "
+  },
+  {
+   "tagID": "6f336963-8bcf-468f-bf4a-a7644d0a0bcc",
+   "name": "الطوارئ"
+  },
+  {
+   "tagID": "87481941-b4a8-49b1-b890-c7bdbe08d0e2",
+   "name": "وزارة الصحة"
+  },
+  {
+   "tagID": "6b8aa252-9efd-47cd-950f-b9596005f91b",
+   "name": "المراجعون "
+  }
+ ],
+ "rating": 0.0,
+ "totalReviews": 0,
+ "userRating": null
+}

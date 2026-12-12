@@ -1,0 +1,17 @@
+﻿folder,format,cells_scanned,national_id_or_iqama,mobile_number,email,date,iban,identifier_like_headers
+A_population_2022,csv,90,0,0,0,0,0,0
+A_population_2022,xlsx,90,0,0,0,0,0,0
+B_bloodbanks_2023,xlsx,88,0,0,0,0,0,0
+B_bloodbanks_2023,csv,88,0,0,0,0,0,0
+B_bloodbanks_2024,xlsx,88,0,0,0,0,0,0
+B_bloodbanks_2024,csv,88,0,0,0,0,0,0
+C_emergency_2023_v1,csv,132,0,0,0,0,0,0
+C_emergency_2023_v1,xlsx,132,0,0,0,0,0,0
+C_emergency_2023_v2,xlsx,308,0,0,0,0,0,0
+C_emergency_2023_v2,csv,308,0,0,0,0,0,0
+D_infectious_2023_part1,xlsx,398,0,0,0,0,0,0
+D_infectious_2023_part1,csv,398,0,0,0,0,0,0
+D_infectious_2023_part2,csv,329,0,0,0,0,0,0
+D_infectious_2023_part2,xlsx,329,0,0,0,0,0,0
+D_infectious_2023_part3,csv,396,0,0,0,0,0,0
+D_infectious_2023_part3,xlsx,396,0,0,0,0,0,0

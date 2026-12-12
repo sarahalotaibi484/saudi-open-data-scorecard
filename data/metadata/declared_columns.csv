@@ -1,0 +1,87 @@
+﻿folder,dataset_id,format,resource_id,position,column_name,column_name_repr,has_edge_whitespace,declared_type
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,XLSX,f731fbbf-3c38-4408-8f78-753232647f2e,0,Health Region,'Health Region',False,text
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,XLSX,f731fbbf-3c38-4408-8f78-753232647f2e,1,Total,'Total',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,XLSX,f731fbbf-3c38-4408-8f78-753232647f2e,2,Saudi,'Saudi',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,XLSX,f731fbbf-3c38-4408-8f78-753232647f2e,3,Non Saudi,'Non Saudi',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,CSV,fcf14283-2138-4f27-b20d-a6e4fb4a9693,0,Total,'Total',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,CSV,fcf14283-2138-4f27-b20d-a6e4fb4a9693,1,Saudi,'Saudi',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,CSV,fcf14283-2138-4f27-b20d-a6e4fb4a9693,2,Non Saudi,'Non Saudi',False,numeric
+A_population_2022,0c803464-a26c-4105-8a12-130f3c5a95bd,CSV,fcf14283-2138-4f27-b20d-a6e4fb4a9693,3,Health Region,'Health Region',False,text
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,XLSX,e6267952-9120-4cb6-84b4-e8599dcbdcf6,0,No. of transfused blood units,'No. of transfused blood units',False,numeric
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,XLSX,e6267952-9120-4cb6-84b4-e8599dcbdcf6,1,Total investigations,'Total investigations',False,numeric
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,XLSX,e6267952-9120-4cb6-84b4-e8599dcbdcf6,2,No. of collected blood units,'No. of collected blood units',False,numeric
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,XLSX,e6267952-9120-4cb6-84b4-e8599dcbdcf6,3,Health Region,'Health Region',False,text
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,CSV,2100a6cc-7855-41b6-b563-fface0df75ce,0,No. of transfused blood units,'No. of transfused blood units',False,numeric
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,CSV,2100a6cc-7855-41b6-b563-fface0df75ce,1,No. of collected blood units,'No. of collected blood units',False,numeric
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,CSV,2100a6cc-7855-41b6-b563-fface0df75ce,2,Health Region,'Health Region',False,text
+B_bloodbanks_2023,407e1db6-3f3d-419e-afca-17aff8da7217,CSV,2100a6cc-7855-41b6-b563-fface0df75ce,3,No. of transfused blood units,'No. of transfused blood units',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,XLSX,6ce1c00a-f85f-4856-aba3-1976a293c354,0,No. of transfused blood units,'No. of transfused blood units',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,XLSX,6ce1c00a-f85f-4856-aba3-1976a293c354,1,Health Region,'Health Region',False,text
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,XLSX,6ce1c00a-f85f-4856-aba3-1976a293c354,2,No. of  Investigations,'No. of  Investigations',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,XLSX,6ce1c00a-f85f-4856-aba3-1976a293c354,3,No. of Blood Donors,'No. of Blood Donors',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,CSV,cce7f7b8-7d7f-40c1-a386-71c768ba78a6,0,Health Region,'Health Region',False,text
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,CSV,cce7f7b8-7d7f-40c1-a386-71c768ba78a6,1,No. of transfused blood units,'No. of transfused blood units',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,CSV,cce7f7b8-7d7f-40c1-a386-71c768ba78a6,2,No. of Blood Donors,'No. of Blood Donors',False,numeric
+B_bloodbanks_2024,618e48ec-88b5-49f7-8989-21c8216e7782,CSV,cce7f7b8-7d7f-40c1-a386-71c768ba78a6,3,No. of  Investigations,'No. of  Investigations',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,CSV,6e8c20a3-4942-4a03-af97-139319b4b641,0,Saudi Female,'Saudi Female',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,CSV,6e8c20a3-4942-4a03-af97-139319b4b641,1,Saudi Male,'Saudi Male',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,CSV,6e8c20a3-4942-4a03-af97-139319b4b641,2,Non-Saudi Male,'Non-Saudi Male',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,CSV,6e8c20a3-4942-4a03-af97-139319b4b641,3,Non-Saudi Female,'Non-Saudi Female',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,CSV,6e8c20a3-4942-4a03-af97-139319b4b641,4,Health Region,'Health Region',False,text
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,XLSX,b4098a49-bac4-4af2-9f00-5385d855240c,0,Saudi Male,'Saudi Male',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,XLSX,b4098a49-bac4-4af2-9f00-5385d855240c,1,Health Region,'Health Region',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,XLSX,b4098a49-bac4-4af2-9f00-5385d855240c,2,Non-Saudi Male,'Non-Saudi Male',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,XLSX,b4098a49-bac4-4af2-9f00-5385d855240c,3,Saudi Female,'Saudi Female',False,numeric
+C_emergency_2023_v1,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,XLSX,b4098a49-bac4-4af2-9f00-5385d855240c,4,Non-Saudi Female,'Non-Saudi Female',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,0,Non-Saudi Female ,'Non-Saudi Female ',True,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,1,Total,'Total',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,2,Health Region,'Health Region',False,text
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,3,Saudi Female,'Saudi Female',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,4,Saudi Male,'Saudi Male',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,XLSX,b44fa448-5f26-41c4-832b-5e0efbe962a6,5,Non-Saudi Female ,'Non-Saudi Female ',True,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,0,Non-Saudi Male,'Non-Saudi Male',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,1,Health Region,'Health Region',False,text
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,2,Saudi Male,'Saudi Male',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,3,Saudi Female,'Saudi Female',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,4,Total,'Total',False,numeric
+C_emergency_2023_v2,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,CSV,f9cd00db-6f1a-4e32-9935-cdcafbd49cfb,5,Non-Saudi Female ,'Non-Saudi Female ',True,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,0,Typhoid & paratyphoid,'Typhoid & paratyphoid',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,1,Bacillary dysentery (Shigellosis),'Bacillary dysentery (Shigellosis)',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,2,Khurma fever,'Khurma fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,3,Echinococcus hydatid disease,'Echinococcus hydatid disease',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,4,Yellow fever,'Yellow fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,5,Dengue fever,'Dengue fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,6,Rabies,'Rabies',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,7,Plague,'Plague',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,8,Health Region,'Health Region',False,text
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,9,Salmonella,'Salmonella',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,10,Hepatitis    ,'Hepatitis    ',True,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,XLSX,cd138d5f-6766-4765-9c85-29b4f1002e52,11,Rift vally fever,'Rift vally fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,0,Plague,'Plague',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,1,Health Region,'Health Region',False,text
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,2,Bacillary dysentery (Shigellosis),'Bacillary dysentery (Shigellosis)',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,3,Yellow fever,'Yellow fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,4,Rabies,'Rabies',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,5,Dengue fever,'Dengue fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,6,Khurma fever,'Khurma fever',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,7,Hepatitis,'Hepatitis',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,8,Echinococcus hydatid disease,'Echinococcus hydatid disease',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,9,Typhoid & paratyphoid,'Typhoid & paratyphoid',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,10,Salmonella,'Salmonella',False,numeric
+D_infectious_2023_part1,51525919-afc3-4f0b-8929-7c020e749d04,CSV,8363d423-f4d0-4afe-8e6a-ad42f7f28161,11,Rift Vally fever,'Rift Vally fever',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,0,Brucellosis,'Brucellosis',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,1,Rubella,'Rubella',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,2,Health Region,'Health Region',False,text
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,3,Poliomyelitis,'Poliomyelitis',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,4,Whooping cough,'Whooping cough',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,5,Chickenpox,'Chickenpox',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,CSV,bc158882-8207-4ed2-8ed7-87a20191b2df,6,Meningitis,'Meningitis',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,XLSX,6b895062-bc26-4d84-8677-b2387b84550c,0,Brucellosis,'Brucellosis',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,XLSX,6b895062-bc26-4d84-8677-b2387b84550c,1,Health Region,'Health Region',False,text
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,XLSX,6b895062-bc26-4d84-8677-b2387b84550c,2,Chickenpox,'Chickenpox',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,XLSX,6b895062-bc26-4d84-8677-b2387b84550c,3,Rubella,'Rubella',False,numeric
+D_infectious_2023_part2,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,XLSX,6b895062-bc26-4d84-8677-b2387b84550c,4,Cholera,'Cholera',False,numeric
+D_infectious_2023_part3,eebbefe8-604c-4777-afd1-009a7c805cb4,XLSX,34916a0a-d9e5-4194-abca-6cc5836fa6ce,0,Hepatitis,'Hepatitis',False,numeric
+D_infectious_2023_part3,eebbefe8-604c-4777-afd1-009a7c805cb4,XLSX,34916a0a-d9e5-4194-abca-6cc5836fa6ce,1,Health Region,'Health Region',False,text
+D_infectious_2023_part3,eebbefe8-604c-4777-afd1-009a7c805cb4,CSV,c6d7f809-8894-4105-a45b-ab6ef61685a6,0,Hepatitis,'Hepatitis',False,numeric
+D_infectious_2023_part3,eebbefe8-604c-4777-afd1-009a7c805cb4,CSV,c6d7f809-8894-4105-a45b-ab6ef61685a6,1,Health region,'Health region',False,text

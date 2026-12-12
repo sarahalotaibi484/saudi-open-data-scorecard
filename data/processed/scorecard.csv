@@ -1,0 +1,9 @@
+﻿dataset,title_en,dataset_id,Completeness,Validity,Uniqueness,Consistency,Timeliness,Overall,Rank,as_of
+A_population_2022,Population By Health Regions and Nationality 2022G,0c803464-a26c-4105-8a12-130f3c5a95bd,92.8,83.3,100.0,93.8,7.4,75.5,7,2026-12-10
+B_bloodbanks_2023,Activities at MoH Blood Banks by Health Region 2023G,407e1db6-3f3d-419e-afca-17aff8da7217,92.8,97.3,100.0,96.9,27.4,82.9,3,2026-12-10
+B_bloodbanks_2024,Activities at MoH Blood Banks by Health Region 2024,618e48ec-88b5-49f7-8989-21c8216e7782,92.8,73.3,100.0,86.7,75.0,85.6,1,2026-12-10
+C_emergency_2023_v1,Medical Emergency Encounters in the MOH Hospitals by Sex Nationality and Health Region 2023G,c344a2b3-59e5-4b24-8ecf-97fcec54ee12,92.8,98.3,100.0,95.8,29.2,83.2,2,2026-12-10
+C_emergency_2023_v2,Medical Emergency Encounters in the MOH Hospitals by Sex Nationality and Health Region ,1e18687f-bd5a-4635-a5dc-f7906b2f89d9,92.8,87.8,100.0,78.6,45.0,80.8,6,2026-12-10
+D_infectious_2023_part1,Reported Cases of Notifiable Infectious Diseases by Health Region 2023G,51525919-afc3-4f0b-8929-7c020e749d04,92.8,97.8,100.0,90.3,32.2,82.6,4,2026-12-10
+D_infectious_2023_part2,Reported Cases of Notifiable Infectious Diseases by Health Region 2023,66cea4e3-eefa-4c95-92dc-3b89ca8b6db0,92.7,98.2,100.0,84.2,30.2,81.1,5,2026-12-10
+D_infectious_2023_part3,Reported Cases of  Notifiable Infectious Diseases by Health Region 2023G,eebbefe8-604c-4777-afd1-009a7c805cb4,92.8,98.3,66.7,76.4,28.2,72.5,8,2026-12-10

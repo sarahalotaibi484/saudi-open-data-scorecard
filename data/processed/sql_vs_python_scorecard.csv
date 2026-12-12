@@ -1,0 +1,9 @@
+﻿dataset,Completeness_python,Validity_python,Uniqueness_python,Consistency_python,Timeliness_python,Overall_python,Rank_python,Completeness_sql,Validity_sql,Uniqueness_sql,Consistency_sql,Timeliness_sql,Overall_sql,Rank_sql,max_abs_diff,rank_match,match
+A_population_2022,92.8,83.3,100.0,93.8,7.4,75.5,7,92.9,83.3,100.0,93.8,7.5,75.5,7,0.10000000000000853,True,True
+B_bloodbanks_2023,92.8,97.3,100.0,96.9,27.4,82.9,3,92.9,97.3,100.0,96.9,27.3,82.9,3,0.10000000000000853,True,True
+B_bloodbanks_2024,92.8,73.3,100.0,86.7,75.0,85.6,1,92.9,73.3,100.0,86.7,74.9,85.6,1,0.10000000000000853,True,True
+C_emergency_2023_v1,92.8,98.3,100.0,95.8,29.2,83.2,2,92.9,98.3,100.0,95.8,29.2,83.3,2,0.10000000000000853,True,True
+C_emergency_2023_v2,92.8,87.8,100.0,78.6,45.0,80.8,6,92.9,87.8,100.0,78.6,45.0,80.9,6,0.10000000000000853,True,True
+D_infectious_2023_part1,92.8,97.8,100.0,90.3,32.2,82.6,4,92.9,97.8,100.0,90.3,32.2,82.6,4,0.10000000000000853,True,True
+D_infectious_2023_part2,92.7,98.2,100.0,84.2,30.2,81.1,5,92.7,98.2,100.0,84.2,30.2,81.0,5,0.09999999999999432,True,True
+D_infectious_2023_part3,92.8,98.3,66.7,76.4,28.2,72.5,8,92.9,98.3,66.7,76.4,28.2,72.5,8,0.10000000000000853,True,True

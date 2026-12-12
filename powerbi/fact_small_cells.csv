@@ -1,0 +1,103 @@
+﻿dataset,level,region,region_in_A,region_population,column,count,threshold,counted_in_summary,note
+C_emergency_2023_v2,region,Al-Jouf,Al-Jouf,400806.0,Neurosurgery,3.0,1-4,True,
+D_infectious_2023_part1,region,Ta`if,Ta`if,1101571.0,Hepatitis A,4.0,1-4,True,
+D_infectious_2023_part1,region,Medinah,Medinah,2137983.0,Hepatitis A,4.0,1-4,True,
+D_infectious_2023_part1,region,Al-Ahsa,Al-Ahsa,1104267.0,Hepatitis A,4.0,1-4,True,
+D_infectious_2023_part1,region,Hafr Al-Baten,Hafr Al-Baten,467007.0,Hepatitis A,1.0,1-4,True,
+D_infectious_2023_part1,region,Tabouk,Tabouk,886036.0,Hepatitis A,1.0,1-4,True,
+D_infectious_2023_part1,region,Ha`il,Ha`il,746406.0,Hepatitis A,1.0,1-4,True,
+D_infectious_2023_part1,region,Northern Borders,Northern,373577.0,Hepatitis A,1.0,1-4,True,
+D_infectious_2023_part1,region,Jazan,Jazan,1404997.0,Hepatitis A,3.0,1-4,True,
+D_infectious_2023_part1,region,Qurayyat,Qurayyat,195016.0,Hepatitis C ( HCV-PCR),2.0,1-4,True,
+D_infectious_2023_part1,region,Eastern,Eastern,3553980.0,Hepatitis D,1.0,1-4,True,
+D_infectious_2023_part1,region,Al-Ahsa,Al-Ahsa,1104267.0,Hepatitis D,1.0,1-4,True,
+D_infectious_2023_part1,national total,Total,Total,,Hepatitis D,2.0,1-4,True,
+D_infectious_2023_part1,region,Aseer,Aseer,1714757.0,Other infectious hepatitis,1.0,1-4,True,
+D_infectious_2023_part1,national total,Total,Total,,Other infectious hepatitis,1.0,1-4,True,
+D_infectious_2023_part1,region,The Holy Capital,The Holy Capital,2677810.0,Bacillary dysentery (Shigellosis),4.0,1-4,True,
+D_infectious_2023_part1,region,Ta`if,Ta`if,1101571.0,Bacillary dysentery (Shigellosis),1.0,1-4,True,
+D_infectious_2023_part1,region,Medinah,Medinah,2137983.0,Bacillary dysentery (Shigellosis),4.0,1-4,True,
+D_infectious_2023_part1,region,Al-Ahsa,Al-Ahsa,1104267.0,Bacillary dysentery (Shigellosis),3.0,1-4,True,
+D_infectious_2023_part1,region,Jazan,Jazan,1404997.0,Bacillary dysentery (Shigellosis),3.0,1-4,True,
+D_infectious_2023_part1,region,Najran,Najran,592300.0,Bacillary dysentery (Shigellosis),1.0,1-4,True,
+D_infectious_2023_part1,region,Hafr Al-Baten,Hafr Al-Baten,467007.0,Salmonella,2.0,1-4,True,
+D_infectious_2023_part1,region,Northern Borders,Northern,373577.0,Salmonella,1.0,1-4,True,
+D_infectious_2023_part1,region,Qunfudah,Qunfudah,270266.0,Salmonella,3.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Diphtheria,1.0,1-4,True,
+D_infectious_2023_part2,region,Eastern,Eastern,3553980.0,Diphtheria,1.0,1-4,True,
+D_infectious_2023_part2,national total,Total,Total,,Diphtheria,2.0,1-4,True,
+D_infectious_2023_part2,region,Hafr Al-Baten,Hafr Al-Baten,467007.0,Whooping cough,4.0,1-4,True,
+D_infectious_2023_part2,region,Bishah,Bishah,309528.0,Whooping cough,1.0,1-4,True,
+D_infectious_2023_part2,region,Ha`il,Ha`il,746406.0,Whooping cough,2.0,1-4,True,
+D_infectious_2023_part2,region,Jazan,Jazan,1404997.0,Whooping cough,2.0,1-4,True,
+D_infectious_2023_part2,region,Najran,Najran,592300.0,Whooping cough,3.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Tetanus neonatorum,2.0,1-4,True,
+D_infectious_2023_part2,region,Jeddah,Jeddah,3971816.0,Tetanus neonatorum,1.0,1-4,True,
+D_infectious_2023_part2,national total,Total,Total,,Tetanus neonatorum,3.0,1-4,True,
+D_infectious_2023_part2,region,Bishah,Bishah,309528.0,Measles,1.0,1-4,True,
+D_infectious_2023_part2,region,Qunfudah,Qunfudah,270266.0,Measles,4.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Mumps,2.0,1-4,True,
+D_infectious_2023_part2,region,Medinah,Medinah,2137983.0,Mumps,3.0,1-4,True,
+D_infectious_2023_part2,region,Bishah,Bishah,309528.0,Mumps,1.0,1-4,True,
+D_infectious_2023_part2,region,Tabouk,Tabouk,886036.0,Mumps,2.0,1-4,True,
+D_infectious_2023_part2,region,Ha`il,Ha`il,746406.0,Mumps,1.0,1-4,True,
+D_infectious_2023_part2,region,Northern Borders,Northern,373577.0,Mumps,4.0,1-4,True,
+D_infectious_2023_part2,region,Jazan,Jazan,1404997.0,Mumps,1.0,1-4,True,
+D_infectious_2023_part2,region,Qunfudah,Qunfudah,270266.0,Mumps,1.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Rubella,3.0,1-4,True,
+D_infectious_2023_part2,region,Qaseem,Qaseem,1336179.0,Rubella,3.0,1-4,True,
+D_infectious_2023_part2,region,Al-Ahsa,Al-Ahsa,1104267.0,Rubella,2.0,1-4,True,
+D_infectious_2023_part2,region,Aseer,Aseer,1714757.0,Rubella,3.0,1-4,True,
+D_infectious_2023_part2,region,Bishah,Bishah,309528.0,Rubella,1.0,1-4,True,
+D_infectious_2023_part2,region,Ha`il,Ha`il,746406.0,Rubella,3.0,1-4,True,
+D_infectious_2023_part2,region,Northern Borders,Northern,373577.0,Rubella,1.0,1-4,True,
+D_infectious_2023_part2,region,Jazan,Jazan,1404997.0,Rubella,3.0,1-4,True,
+D_infectious_2023_part2,region,Qurayyat,Qurayyat,195016.0,Rubella,2.0,1-4,True,
+D_infectious_2023_part2,region,Jeddah,Jeddah,3971816.0,Meningitis : Meningococcal,1.0,1-4,True,
+D_infectious_2023_part2,region,Eastern,Eastern,3553980.0,Meningitis : Meningococcal,2.0,1-4,True,
+D_infectious_2023_part2,region,Northern Borders,Northern,373577.0,Meningitis : Meningococcal,1.0,1-4,True,
+D_infectious_2023_part2,region,Jazan,Jazan,1404997.0,Meningitis : Meningococcal,1.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Meningitis : Pneumococcal,4.0,1-4,True,
+D_infectious_2023_part2,region,Jeddah,Jeddah,3971816.0,Meningitis : Pneumococcal,3.0,1-4,True,
+D_infectious_2023_part2,region,Ta`if,Ta`if,1101571.0,Meningitis : Pneumococcal,1.0,1-4,True,
+D_infectious_2023_part2,region,Medinah,Medinah,2137983.0,Meningitis : Pneumococcal,2.0,1-4,True,
+D_infectious_2023_part2,region,Al-Ahsa,Al-Ahsa,1104267.0,Meningitis : Pneumococcal,4.0,1-4,True,
+D_infectious_2023_part2,region,Najran,Najran,592300.0,Meningitis : Pneumococcal,1.0,1-4,True,
+D_infectious_2023_part2,region,Qunfudah,Qunfudah,270266.0,Meningitis : Pneumococcal,2.0,1-4,True,
+D_infectious_2023_part2,region,Riyadh,Riyadh,8591748.0,Meningitis : Haemophilus Infl.,4.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Meningitis : Haemophilus Infl.,2.0,1-4,True,
+D_infectious_2023_part2,region,Jeddah,Jeddah,3971816.0,Meningitis : Haemophilus Infl.,1.0,1-4,True,
+D_infectious_2023_part2,region,Eastern,Eastern,3553980.0,Meningitis : Haemophilus Infl.,2.0,1-4,True,
+D_infectious_2023_part2,region,Al-Ahsa,Al-Ahsa,1104267.0,Meningitis : Haemophilus Infl.,2.0,1-4,True,
+D_infectious_2023_part2,region,Qurayyat,Qurayyat,195016.0,Meningitis : Haemophilus Infl.,1.0,1-4,True,
+D_infectious_2023_part2,region,The Holy Capital,The Holy Capital,2677810.0,Meningitis and Other causes,4.0,1-4,True,
+D_infectious_2023_part2,region,Medinah,Medinah,2137983.0,Meningitis and Other causes,3.0,1-4,True,
+D_infectious_2023_part2,region,Bishah,Bishah,309528.0,Meningitis and Other causes,1.0,1-4,True,
+D_infectious_2023_part2,region,Tabouk,Tabouk,886036.0,Meningitis and Other causes,4.0,1-4,True,
+D_infectious_2023_part2,region,Ha`il,Ha`il,746406.0,Meningitis and Other causes,1.0,1-4,True,
+D_infectious_2023_part2,region,Jazan,Jazan,1404997.0,Meningitis and Other causes,3.0,1-4,True,
+D_infectious_2023_part2,region,Najran,Najran,592300.0,Meningitis and Other causes,1.0,1-4,True,
+D_infectious_2023_part2,region,Qurayyat,Qurayyat,195016.0,Meningitis and Other causes,1.0,1-4,True,
+D_infectious_2023_part3,region,Ta`if,Ta`if,1101571.0,Hepatitis A,4.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Medinah,Medinah,2137983.0,Hepatitis A,4.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Al-Ahsa,Al-Ahsa,1104267.0,Hepatitis A,4.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Hafr Al-Baten,Hafr Al-Baten,467007.0,Hepatitis A,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Tabouk,Tabouk,886036.0,Hepatitis A,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Ha`il,Ha`il,746406.0,Hepatitis A,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Northern Borders,Northern,373577.0,Hepatitis A,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Jazan,Jazan,1404997.0,Hepatitis A,3.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Qurayyat,Qurayyat,195016.0,Hepatitis C ( HCV-PCR),2.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Eastern,Eastern,3553980.0,Hepatitis D,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Al-Ahsa,Al-Ahsa,1104267.0,Hepatitis D,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,national total,Total,Total,,Hepatitis D,2.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Aseer,Aseer,1714757.0,Other infectious hepatitis,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,national total,Total,Total,,Other infectious hepatitis,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,The Holy Capital,The Holy Capital,2677810.0,Bacillary dysentery (Shigellosis),4.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Ta`if,Ta`if,1101571.0,Bacillary dysentery (Shigellosis),1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Medinah,Medinah,2137983.0,Bacillary dysentery (Shigellosis),4.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Al-Ahsa,Al-Ahsa,1104267.0,Bacillary dysentery (Shigellosis),3.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Jazan,Jazan,1404997.0,Bacillary dysentery (Shigellosis),3.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Najran,Najran,592300.0,Bacillary dysentery (Shigellosis),1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Hafr Al-Baten,Hafr Al-Baten,467007.0,Salmonella,2.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Northern Borders,Northern,373577.0,Salmonella,1.0,1-4,False,duplicate of D_infectious_2023_part1
+D_infectious_2023_part3,region,Qunfudah,Qunfudah,270266.0,Salmonella,3.0,1-4,False,duplicate of D_infectious_2023_part1

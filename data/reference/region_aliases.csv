@@ -1,0 +1,7 @@
+alias,region_in_A,where_seen,note
+Northern Borders,Northern,"B 2023, B 2024, C v1, C v2, D part1-3","Official health region name is Northern Borders; dataset A shortens it to Northern"
+Madinah,Medinah,B 2024,Different English transliteration of the same region
+Qassim,Qaseem,B 2024,Different English transliteration of the same region
+Asir,Aseer,B 2024,Different English transliteration of the same region
+Hail,Ha`il,B 2024,Different English transliteration of the same region
+Al Jouf,Al-Jouf,B 2024,Hyphen missing

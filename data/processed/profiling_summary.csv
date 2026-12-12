@@ -1,0 +1,17 @@
+﻿folder,format,file,header_row,data_rows,data_cols,notes,text_dtype,empty_cells,non_numeric_values,duplicate_rows,duplicate_regions,regions,match_after_trim,match_only_loosely,cells_with_comma,actual_cols,declared_cols,coverage_pct,total_row_mismatches
+A_population_2022,csv,Population By Health Regions and Nationality 2022.csv,1,21,4,"1 title row(s) above header: ['Population By Health Regions and Nationality, 2022G.']; 1 footer row(s) removed: ['Source: General Authority for Statistics.']",3,0,0,0,0,20,20,0,63,4,4,100.0,0
+A_population_2022,xlsx,Population By Health Regions and Nationality 2022G.xlsx,1,21,4,"1 title row(s) above header: ['Population By Health Regions and Nationality, 2022G.']; 1 footer row(s) removed: ['Source: General Authority for Statistics.']",1,0,0,0,0,20,20,0,0,4,4,100.0,0
+B_bloodbanks_2023,xlsx,Activities at MoH Blood Banks by Health Region.xlsx,0,21,4,-,0,0,0,0,0,20,19,0,0,4,4,100.0,0
+B_bloodbanks_2023,csv,Activities at MoH Blood Banks by Health Regions.csv,0,21,4,-,0,0,0,0,0,20,19,0,0,4,4,75.0,0
+B_bloodbanks_2024,xlsx,Activities at MoH Blood Banks 2024.xlsx,0,21,4,-,0,0,0,0,0,20,14,2,0,4,4,100.0,0
+B_bloodbanks_2024,csv,Activities at MoH Blood Banks.csv,0,21,4,-,3,0,0,0,0,20,14,2,63,4,4,100.0,0
+C_emergency_2023_v1,csv,Medical Emergency Encounters in MOH Hospitals.csv,0,21,6,-,0,0,0,0,0,20,19,0,0,6,5,83.3,0
+C_emergency_2023_v1,xlsx,Medical Emergency Encounters in the MOH Hospitals.xlsx,0,21,6,-,0,0,0,0,0,20,19,0,0,6,5,83.3,0
+C_emergency_2023_v2,xlsx,Medical Emergency Encounters in the MOH Hospital.xlsx,0,21,14,-,0,0,0,0,0,20,19,0,0,14,6,14.3,0
+C_emergency_2023_v2,csv,Medical Emergency Encounters in the MOH Hospitals.csv,0,21,14,-,13,0,0,0,0,20,19,0,172,14,6,14.3,0
+D_infectious_2023_part1,xlsx,Notifiable Infectious Diseases by Health Region.xlsx,1,21,18,"1 title row(s) above header: ['Reported Cases of  Notifiable Infectious Diseases by Health Region, 2023G']; 1 sub-header row(s) merged into header",7,0,0,0,0,20,19,0,0,18,12,61.1,0
+D_infectious_2023_part1,csv,Notifiable Infectious Diseases with Health Region.csv,1,21,18,"1 title row(s) above header: ['Reported Cases of  Notifiable Infectious Diseases by Health Region, 2023G']; 1 sub-header row(s) merged into header; 1 fully empty column(s) removed",9,0,0,0,0,20,19,0,12,18,12,55.6,0
+D_infectious_2023_part2,csv,Notifiable Infectious Diseases by Health R 2023.csv,0,21,15,26 fully empty row(s) removed; 1 fully empty column(s) removed,3,1,0,0,0,20,19,0,3,15,7,40.0,0
+D_infectious_2023_part2,xlsx,Notifiable Infectious Diseases by Health Region.xlsx,0,21,15,-,0,1,0,0,0,20,19,0,0,15,5,33.3,0
+D_infectious_2023_part3,csv,Reported Cases of Notifiable Infectious Disease.csv,0,21,18,-,0,0,0,0,0,20,19,0,0,18,2,0.0,0
+D_infectious_2023_part3,xlsx,Reported Cases of Notifiable Infectious Diseases.xlsx,0,21,18,-,0,0,0,0,0,20,19,0,0,18,2,5.6,0
