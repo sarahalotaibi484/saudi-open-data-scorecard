@@ -293,7 +293,7 @@ sequenceDiagram
 | `data/reference/region_aliases.csv` | 1, 2b | 6 documented spelling variants of region names, used only for joins | Governance notebook, anomaly notebook, Power BI region table |
 | `notebooks/03_governance_pdpl.ipynb` | 1, 2b | Identifier scan, small-cell (1–4) screen, NDMO classification check per dataset | `identifier_scan.csv`, `small_cells.csv`, `classification_assessment.csv` |
 | `notebooks/04_anomalies.ipynb` (optional) | 1 | Rates per 100,000, IQR outlier screen, blood bank year-on-year change | `anomaly_*.csv`, report section 6 |
-| `docs/BUSINESS_GLOSSARY.md` + `data/reference/business_glossary.csv` | none | 16 terms with Arabic name, working definition, unit, columns and quality notes; draft for the publisher to confirm | README; questions to the publisher |
+| `data/reference/business_glossary.xlsx` (+ CSV, `docs/BUSINESS_GLOSSARY.md` index) | none | Register of 14 business terms and 5 indicators: Arabic/English name and description, misconception, business logic, source, impact and classification level, personal-data flags, domain, owner. Draft for the publisher to confirm | README; questions to the publisher |
 | `scripts/export_powerbi.py` | 1 | Turns the outputs into 11 star-schema tables | `powerbi/*.csv` |
 | `powerbi/POWERBI_GUIDE.md` | 0, 1 | Click-by-click build steps, relationships, DAX measures, expected values | The `.pbix` file |
 | `powerbi/saudi_open_data_scorecard.pbix` | 0, 1 | 5-page report built from the 11 tables: scorecard, rule detail, findings, disclosure risk, region rates | The decision maker in Level 0 |

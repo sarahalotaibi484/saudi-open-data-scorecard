@@ -57,7 +57,8 @@ The scoring rules (rule, formula, why) are listed in a table at the top of noteb
 Every observation is logged with evidence (file + row/column) in [`findings_log.md`](findings_log.md).
 Diagrams of how the pieces fit together, at three zoom levels, are in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 The terms used in the data (health region, emergency encounter, blood donors vs collected units, notifiable disease, small cell…)
-are defined in the [business glossary](docs/BUSINESS_GLOSSARY.md).
+are defined in the business glossary register [`data/reference/business_glossary.xlsx`](data/reference/business_glossary.xlsx)
+(14 terms and 5 indicators, Arabic and English; index in [`docs/BUSINESS_GLOSSARY.md`](docs/BUSINESS_GLOSSARY.md)).
 
 ## Key findings
 
@@ -148,7 +149,7 @@ data/metadata/       portal metadata (raw JSON + tables), file inventory
 data/reference/      region alias table (documented spelling variants), business glossary CSV
 data/processed/      cleaned tables, scorecard, governance and anomaly outputs, SQLite DB (not in git)
 notebooks/           01 profiling, 02 quality scores, 03 governance/PDPL, 04 anomalies
-scripts/             reading/cleaning helpers, metadata fetch, SQLite load + checks, Power BI export
+scripts/             reading/cleaning helpers, metadata fetch, SQLite load + checks, Power BI export, glossary build
 sql/                 00 views, 01–05 one file per dimension, 06 scorecard
 powerbi/             11 tables, POWERBI_GUIDE.md and the built report (.pbix)
 docs/                architecture diagrams, business glossary
